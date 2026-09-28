@@ -1,0 +1,37 @@
+{
+  "snapshot_version": "mbrx-2026-07-27-v1",
+  "as_of_time": "2026-07-27T00:00:00Z",
+  "issuer_id": "issuer_mbrx",
+  "security_id": "mbrx",
+  "ticker": "MBRX",
+  "status": "validated",
+  "source_refs": [
+    {
+      "source_id": "project_doc_v1_7",
+      "kind": "project_document",
+      "uri": "MQFS_Documento_Maestro_Proyecto_v1_7(1).docx",
+      "retrieved_at": "2026-07-27T00:00:00Z"
+    }
+  ],
+  "evidence_spans": [
+    {
+      "evidence_id": "doc_scope_mbrx",
+      "source_id": "project_doc_v1_7",
+      "description": "El documento define a MBRX como primer caso de uso y exige arranque real-data-first."
+    }
+  ],
+  "data_quality_flags": [
+    {
+      "code": "SOURCE_MISSING",
+      "severity": "warning",
+      "message": "Snapshot actualizado para refrescar mercado y filings reales del caso MBRX a 27 de julio de 2026.",
+      "blocking": false
+    }
+  ],
+  "audit_event": {
+    "event_type": "snapshot_initialized",
+    "actor": "codex",
+    "created_at": "2026-07-27T00:00:00Z",
+    "correlation_id": "refresh-mbrx-2026-07-27-001"
+  }
+}

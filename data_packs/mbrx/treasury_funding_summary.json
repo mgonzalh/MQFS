@@ -1,0 +1,117 @@
+{
+  "security_id": "mbrx",
+  "snapshot_version": "mbrx-2026-07-27-v1",
+  "as_of_time": "2026-07-27T00:00:00Z",
+  "observed_warrant_gross_proceeds": {
+    "semantic_status": "observed",
+    "value": 2.7,
+    "source_ref": "sec_archive_0001659617",
+    "assumptions": [],
+    "confidence_score": 0.92
+  },
+  "atm_capacity_max_gross_sales": {
+    "semantic_status": "observed",
+    "value": 8.2,
+    "source_ref": "sec_archive_0001659617",
+    "assumptions": [],
+    "confidence_score": 0.9
+  },
+  "atm_gross_sales_consumed_estimated": {
+    "semantic_status": "inferred",
+    "value": 0.8427422680412372,
+    "source_ref": null,
+    "assumptions": [
+      "Se suma el gross observado del primer trimestre de 2026 (18 mil USD) con una estimación del gross de mayo de 2026.",
+      "El gross de mayo de 2026 se aproxima como net proceeds / (1 - 3%), usando la comisión ATM del 3.0% descrita en el 10-Q del 14 de mayo de 2026.",
+      "La estimación no ajusta por reembolsos de gastos u otros costes menores fuera de la comisión."
+    ],
+    "confidence_score": 0.69
+  },
+  "atm_capacity_remaining_estimated": {
+    "semantic_status": "inferred",
+    "value": 7.357257731958762,
+    "source_ref": null,
+    "assumptions": [
+      "La capacidad restante estimada se calcula como capacidad máxima ATM observada menos gross sales consumido estimado.",
+      "La estimación usa el 10-Q del 14 de mayo de 2026 y asume que no hubo consumos ATM adicionales observados después de esa fecha en este snapshot del viernes 17 de julio de 2026."
+    ],
+    "confidence_score": 0.66
+  },
+  "atm_consumed_ratio_estimated": {
+    "semantic_status": "inferred",
+    "value": 0.10277344732210211,
+    "source_ref": null,
+    "assumptions": [
+      "El ratio consumido estimado se calcula como ATM usado estimado dividido por la capacidad máxima ATM observada.",
+      "Hereda los supuestos del cálculo de ATM usado estimado."
+    ],
+    "confidence_score": 0.66
+  },
+  "atm_remaining_ratio_estimated": {
+    "semantic_status": "inferred",
+    "value": 0.8972265526778979,
+    "source_ref": null,
+    "assumptions": [
+      "El ratio remanente estimado se calcula como ATM restante estimado dividido por la capacidad máxima ATM observada.",
+      "Hereda los supuestos del cálculo de ATM restante estimado."
+    ],
+    "confidence_score": 0.66
+  },
+  "estimated_total_near_term_financing_capacity": {
+    "semantic_status": "inferred",
+    "value": 10.057257731958762,
+    "source_ref": null,
+    "assumptions": [
+      "Se suma ATM restante estimado con proceeds brutos observados por ejercicios de warrants.",
+      "La métrica mezcla capacidad potencial de colocación con entrada de caja ya observada; no equivale a caja disponible neta."
+    ],
+    "confidence_score": 0.61
+  },
+  "cash_balance": {
+    "semantic_status": "observed",
+    "value": 10317.0,
+    "source_ref": "sec_archive_0001659617",
+    "assumptions": [],
+    "confidence_score": 0.95
+  },
+  "burn_rate": {
+    "semantic_status": "inferred",
+    "value": 2037.0,
+    "source_ref": null,
+    "assumptions": [
+      "Se aproxima burn mensual dividiendo el net cash used in operating activities trimestral entre tres meses.",
+      "No ajusta por estacionalidad ni por partidas no recurrentes."
+    ],
+    "confidence_score": 0.72
+  },
+  "runway_months": {
+    "semantic_status": "inferred",
+    "value": 5.06480117820324,
+    "source_ref": null,
+    "assumptions": [
+      "Runway estimado con caja observada al 31 de marzo de 2026.",
+      "El burn mensual se aproxima con net cash used in operating activities / 3.",
+      "No incorpora nueva financiación, cambios de burn ni restricciones de caja."
+    ],
+    "confidence_score": 0.62
+  },
+  "funding_pressure_status": {
+    "semantic_status": "inferred",
+    "value": "presion_de_financiacion_alta",
+    "source_ref": null,
+    "assumptions": [
+      "El runway inferido cae por debajo de seis meses bajo el burn observado del trimestre.",
+      "La capacidad ATM y otras palancas existen, pero la presión de financiación sigue siendo elevada."
+    ],
+    "confidence_score": 0.68
+  },
+  "data_quality_flags": [
+    {
+      "code": "TREASURY_SUMMARY_V1",
+      "severity": "warning",
+      "message": "Resumen inicial de treasury/funding con caja observada y burn/runway inferidos; aún faltan más ajustes financieros.",
+      "blocking": false
+    }
+  ],
+  "lineage_ref": "lineage://mbrx/mbrx-2026-07-27-v1/treasury-funding"
+}

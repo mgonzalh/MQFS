@@ -1,0 +1,47 @@
+{
+  "security_id": "mbrx",
+  "snapshot_version": "mbrx-2026-07-16-v1",
+  "as_of_time": "2026-07-16T00:00:00Z",
+  "forecast_status": "degraded",
+  "horizons": [
+    {
+      "horizon": "1d",
+      "probability_up": {
+        "semantic_status": "missing",
+        "value": null
+      },
+      "probability_down": {
+        "semantic_status": "missing",
+        "value": null
+      },
+      "expected_return": {
+        "semantic_status": "missing",
+        "value": null
+      }
+    },
+    {
+      "horizon": "5d",
+      "probability_up": {
+        "semantic_status": "missing",
+        "value": null
+      },
+      "probability_down": {
+        "semantic_status": "missing",
+        "value": null
+      },
+      "expected_return": {
+        "semantic_status": "missing",
+        "value": null
+      }
+    }
+  ],
+  "data_quality_flags": [
+    {
+      "code": "REVIEW_REQUIRED",
+      "severity": "warning",
+      "message": "No hay evidencia suficiente para producir forecast sin riesgo de falsa precisión.",
+      "blocking": false
+    }
+  ],
+  "lineage_ref": "lineage://mbrx/mbrx-2026-07-16-v1/forecast"
+}

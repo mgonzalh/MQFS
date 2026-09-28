@@ -1,0 +1,136 @@
+{
+  "security_id": "mbrx",
+  "ticker": "MBRX",
+  "snapshot_version": "mbrx-2026-07-27-v1",
+  "as_of_time": "2026-07-27T00:00:00Z",
+  "model_stage": "trained_model_v1",
+  "model_name": "logistic_regression_feature_selected_v2",
+  "label_horizon": "1_5d",
+  "selected_candidate_id": "event_reaction_v2",
+  "selected_feature_names": [
+    "relative_volume_20d",
+    "event_signal_count_30d",
+    "high_relevance_signal_count_30d",
+    "decayed_event_relevance_30d",
+    "days_since_last_signal",
+    "days_since_last_dilution_signal",
+    "days_since_last_warrant_signal",
+    "days_since_last_capital_raising_signal",
+    "latest_signal_is_dilution",
+    "latest_signal_is_warrant",
+    "latest_signal_is_capital_raising",
+    "post_signal_return_pct"
+  ],
+  "selection_strategy": "selección por balanced accuracy, MCC, calibración, robustez temporal interna y penalización adicional de complejidad",
+  "regularization_strength": 0.01,
+  "validation_selection_score": 0.521039,
+  "decision_threshold": 0.5,
+  "intercept": -0.234551,
+  "component_models": [],
+  "feature_weights": [
+    {
+      "feature_name": "relative_volume_20d",
+      "weight": 0.068576,
+      "mean": 1.217068,
+      "std": 2.075222
+    },
+    {
+      "feature_name": "event_signal_count_30d",
+      "weight": -0.154465,
+      "mean": 9.661538,
+      "std": 4.942055
+    },
+    {
+      "feature_name": "high_relevance_signal_count_30d",
+      "weight": 1.106486,
+      "mean": 3.330769,
+      "std": 3.008676
+    },
+    {
+      "feature_name": "decayed_event_relevance_30d",
+      "weight": -0.421955,
+      "mean": 11.967966,
+      "std": 11.467953
+    },
+    {
+      "feature_name": "days_since_last_signal",
+      "weight": -0.097187,
+      "mean": 2.853846,
+      "std": 2.938109
+    },
+    {
+      "feature_name": "days_since_last_dilution_signal",
+      "weight": -0.105552,
+      "mean": 2.861538,
+      "std": 2.93193
+    },
+    {
+      "feature_name": "days_since_last_warrant_signal",
+      "weight": 0.2304,
+      "mean": 6.838462,
+      "std": 6.787776
+    },
+    {
+      "feature_name": "days_since_last_capital_raising_signal",
+      "weight": 0.218806,
+      "mean": 7.1,
+      "std": 7.083947
+    },
+    {
+      "feature_name": "latest_signal_is_dilution",
+      "weight": 0.27384,
+      "mean": 0.992308,
+      "std": 0.087368
+    },
+    {
+      "feature_name": "latest_signal_is_warrant",
+      "weight": 0.3613,
+      "mean": 0.584615,
+      "std": 0.492788
+    },
+    {
+      "feature_name": "latest_signal_is_capital_raising",
+      "weight": 0.632709,
+      "mean": 0.538462,
+      "std": 0.498519
+    },
+    {
+      "feature_name": "post_signal_return_pct",
+      "weight": -0.35065,
+      "mean": 0.321703,
+      "std": 10.220429
+    }
+  ],
+  "metrics": [
+    {
+      "split_name": "train",
+      "row_count": 130,
+      "accuracy": 0.7308,
+      "predicted_positive_rate": 0.4308,
+      "actual_positive_rate": 0.4538
+    },
+    {
+      "split_name": "validation",
+      "row_count": 74,
+      "accuracy": 0.6892,
+      "predicted_positive_rate": 0.5405,
+      "actual_positive_rate": 0.473
+    },
+    {
+      "split_name": "test",
+      "row_count": 75,
+      "accuracy": 0.5333,
+      "predicted_positive_rate": 0.2267,
+      "actual_positive_rate": 0.5067
+    }
+  ],
+  "data_quality_flags": [
+    {
+      "code": "TRAINED_MODEL_V1",
+      "severity": "warning",
+      "message": "El modelo entrenado v1 ya selecciona automáticamente una familia de features candidata, pero todavía no constituye un modelo listo para producción.",
+      "blocking": false
+    }
+  ],
+  "lineage_ref": "lineage://mbrx/mbrx-2026-07-27-v1/trained-model"
+}

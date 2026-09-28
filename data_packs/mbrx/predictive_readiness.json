@@ -1,0 +1,125 @@
+{
+  "security_id": "mbrx",
+  "snapshot_version": "mbrx-2026-07-27-v1",
+  "as_of_time": "2026-07-27T00:00:00Z",
+  "readiness_stage": "market_model_pending",
+  "training_data_status": {
+    "semantic_status": "inferred",
+    "value": "parcial",
+    "source_ref": null,
+    "assumptions": [
+      "Ya existe un primer dataset diario que alinea mercado, labels y señales de filings.",
+      "El siguiente paso es endurecer la selección temporal de features y eliminar señales constantes o poco informativas antes de iterar modelos."
+    ],
+    "confidence_score": 0.78
+  },
+  "market_history_status": {
+    "semantic_status": "inferred",
+    "value": "integrado de forma provisional",
+    "source_ref": null,
+    "assumptions": [
+      "El histórico OHLCV diario ya está disponible en una fuente provisional de mercado.",
+      "Todavía falta mover esa fuente a una integración validada para uso de producción."
+    ],
+    "confidence_score": 0.81
+  },
+  "feature_pipeline_status": {
+    "semantic_status": "inferred",
+    "value": "parcial",
+    "source_ref": null,
+    "assumptions": [
+      "Ya están estructurados drivers de dilución, liquidez y filings.",
+      "Ya existen primeras features de mercado, pero todavía faltan features de reacción post-evento y limpieza de variables estructurales para que varíen por fecha."
+    ],
+    "confidence_score": 0.74
+  },
+  "backtest_status": {
+    "semantic_status": "inferred",
+    "value": "disponible pero insuficiente",
+    "source_ref": null,
+    "assumptions": [
+      "Ya existe una evaluación walk-forward temporal y comparación frente a baseline.",
+      "La señal entrenada todavía no supera de forma consistente a la baseline heurística fuera de muestra."
+    ],
+    "confidence_score": 0.84
+  },
+  "deployment_recommendation": {
+    "semantic_status": "inferred",
+    "value": "mantener en shadow; el forecast público debe seguir degradado hasta superar baseline y walk-forward",
+    "source_ref": null,
+    "assumptions": [
+      "El modelo entrenado y la comparación ya existen en el pipeline reproducible.",
+      "El modelo actual no gana en test frente a la baseline heurística y el walk-forward medio sigue por debajo del umbral operativo."
+    ],
+    "confidence_score": 0.9
+  },
+  "required_datasets": [
+    {
+      "requirement_id": "market_ohlcv_history",
+      "title": "Histórico OHLCV ajustado",
+      "status": "partial",
+      "summary": "El histórico OHLCV diario ya está integrado de forma provisional, pero falta validarlo como fuente de producción y revisar ajustes corporativos."
+    },
+    {
+      "requirement_id": "event_aligned_filings",
+      "title": "Eventos y filings alineados en tiempo",
+      "status": "partial",
+      "summary": "La capa de filings ya existe, pero todavía falta alinear la reacción temporal del mercado tras cada evento."
+    },
+    {
+      "requirement_id": "labels_by_horizon",
+      "title": "Etiquetas por horizonte",
+      "status": "partial",
+      "summary": "Ya podemos construir labels como retorno 1–5d, 5–20d y 20–60d, pero aún falta unirlas al dataset final de entrenamiento."
+    }
+  ],
+  "required_features": [
+    {
+      "requirement_id": "dilution_liquidity_features",
+      "title": "Features de dilución y liquidez",
+      "status": "ready",
+      "summary": "Ya existen runway, overhang, capacidad ATM y monetización de warrants como señal estructural."
+    },
+    {
+      "requirement_id": "market_microstructure_features",
+      "title": "Features de mercado",
+      "status": "partial",
+      "summary": "Ya existen retornos y volatilidad básicas, pero faltan momentum más rico, gaps, volumen anómalo y microestructura adicional."
+    },
+    {
+      "requirement_id": "post_event_response_features",
+      "title": "Features de reacción post-evento",
+      "status": "missing",
+      "summary": "Todavía no medimos cómo responde el mercado tras 8-K, 10-Q, ATM o ejercicios de warrants."
+    }
+  ],
+  "milestones": [
+    {
+      "milestone_id": "structural_signal_v1",
+      "title": "Señal estructural explicativa",
+      "status": "completed",
+      "summary": "Completada: liquidez, dilución, filings y escenarios ya alimentan una lectura probabilística heurística."
+    },
+    {
+      "milestone_id": "market_dataset_v1",
+      "title": "Dataset de mercado alineado",
+      "status": "in_progress",
+      "summary": "En curso: ya existe un training dataset v1 reproducible, pero todavía falta sanear variables estructurales constantes y enriquecer señales de evento por fecha."
+    },
+    {
+      "milestone_id": "backtest_and_calibration",
+      "title": "Backtest y calibración",
+      "status": "in_progress",
+      "summary": "Ya existe entrenamiento temporal, walk-forward y comparación contra baseline, pero la precisión fuera de muestra sigue siendo insuficiente para promover el forecast."
+    }
+  ],
+  "data_quality_flags": [
+    {
+      "code": "PREDICTIVE_V2_PENDING_MODEL_PROMOTION",
+      "severity": "warning",
+      "message": "La readiness predictiva sigue bloqueada por rendimiento insuficiente fuera de muestra; el pipeline ya existe, pero el modelo entrenado no debe promoverse todavía.",
+      "blocking": false
+    }
+  ],
+  "lineage_ref": "lineage://mbrx/mbrx-2026-07-27-v1/predictive-readiness"
+}

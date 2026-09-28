@@ -1,0 +1,75 @@
+{
+  "security_id": "mbrx",
+  "snapshot_version": "mbrx-2026-07-27-v1",
+  "as_of_time": "2026-07-27T00:00:00Z",
+  "common_stock_outstanding": {
+    "semantic_status": "observed",
+    "value": 7065000.0,
+    "source_ref": "sec_archive_0001659617",
+    "assumptions": [],
+    "confidence_score": 0.93
+  },
+  "warrant_share_registration": {
+    "semantic_status": "observed",
+    "value": 6367956.0,
+    "source_ref": "sec_archive_0001659617",
+    "assumptions": [],
+    "confidence_score": 0.95
+  },
+  "warrants_exercised_shares": {
+    "semantic_status": "observed",
+    "value": 1361500.0,
+    "source_ref": "sec_archive_0001659617",
+    "assumptions": [],
+    "confidence_score": 0.92
+  },
+  "remaining_registered_warrant_shares": {
+    "semantic_status": "inferred",
+    "value": 5006456.0,
+    "source_ref": null,
+    "assumptions": [
+      "La base registrada de 424B3 y los ejercicios reportados en 8-K pertenecen al mismo conjunto económico de warrants en esta versión inicial.",
+      "No se han restado cancelaciones, modificaciones ni ejercicios adicionales no capturados en los hechos actuales."
+    ],
+    "confidence_score": 0.55
+  },
+  "warrant_overhang_ratio": {
+    "semantic_status": "inferred",
+    "value": 0.7086278839348903,
+    "source_ref": null,
+    "assumptions": [
+      "El numerador usa remaining_registered_warrant_shares inferido en warrant_state v1.",
+      "El denominador usa common_stock_outstanding observado al 29 de junio de 2026."
+    ],
+    "confidence_score": 0.52
+  },
+  "exercised_vs_registered_ratio": {
+    "semantic_status": "inferred",
+    "value": 0.21380486925474987,
+    "source_ref": null,
+    "assumptions": [
+      "El ratio compara ejercicios observados contra shares registradas observadas del 424B3.",
+      "No ajusta por modificaciones posteriores de la población de warrants."
+    ],
+    "confidence_score": 0.6
+  },
+  "capital_structure_status": {
+    "semantic_status": "inferred",
+    "value": "elevated_warrant_overhang",
+    "source_ref": null,
+    "assumptions": [
+      "Estado resumido basado en overhang de warrants pendientes frente a common stock outstanding.",
+      "Umbral inicial heurístico: elevated si remaining_registered/common_stock_outstanding >= 0.5."
+    ],
+    "confidence_score": 0.45
+  },
+  "data_quality_flags": [
+    {
+      "code": "CAPITAL_STRUCTURE_V1",
+      "severity": "warning",
+      "message": "Resumen inicial con ratios derivados; todavía no integra ATM, convertibles ni blockers.",
+      "blocking": false
+    }
+  ],
+  "lineage_ref": "lineage://mbrx/mbrx-2026-07-27-v1/capital-structure"
+}

@@ -1,0 +1,57 @@
+{
+  "security_id": "mbrx",
+  "ticker": "MBRX",
+  "snapshot_version": "mbrx-2026-07-27-v1",
+  "as_of_time": "2026-07-27T00:00:00Z",
+  "evaluation_stage": "walk_forward_v1",
+  "model_name": "logistic_regression_feature_selected_v2",
+  "selected_feature_names": [
+    "relative_volume_20d",
+    "event_signal_count_30d",
+    "high_relevance_signal_count_30d",
+    "decayed_event_relevance_30d",
+    "days_since_last_signal",
+    "days_since_last_dilution_signal",
+    "days_since_last_warrant_signal",
+    "days_since_last_capital_raising_signal",
+    "latest_signal_is_dilution",
+    "latest_signal_is_warrant",
+    "latest_signal_is_capital_raising",
+    "post_signal_return_pct"
+  ],
+  "horizon": "1_5d",
+  "windows": [
+    {
+      "window_id": "wf_1",
+      "train_end_date": "2026-01-14",
+      "test_start_date": "2026-01-15",
+      "test_end_date": "2026-04-06",
+      "train_row_count": 153,
+      "test_row_count": 55,
+      "accuracy": 0.6727,
+      "predicted_positive_rate": 0.4364,
+      "actual_positive_rate": 0.4727
+    },
+    {
+      "window_id": "wf_2",
+      "train_end_date": "2026-04-06",
+      "test_start_date": "2026-04-07",
+      "test_end_date": "2026-06-24",
+      "train_row_count": 208,
+      "test_row_count": 55,
+      "accuracy": 0.4545,
+      "predicted_positive_rate": 0.0909,
+      "actual_positive_rate": 0.6
+    }
+  ],
+  "average_accuracy": 0.5636,
+  "data_quality_flags": [
+    {
+      "code": "WALK_FORWARD_V1",
+      "severity": "warning",
+      "message": "La evaluación walk-forward v1 ya sigue la familia de features seleccionada por el modelo, pero todavía no incorpora tuning más rico ni recalibración dinámica.",
+      "blocking": false
+    }
+  ],
+  "lineage_ref": "lineage://mbrx/mbrx-2026-07-27-v1/walk-forward"
+}

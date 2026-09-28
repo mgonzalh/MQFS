@@ -1,0 +1,52 @@
+{
+  "security_id": "mbrx",
+  "ticker": "MBRX",
+  "snapshot_version": "mbrx-2026-07-27-v1",
+  "as_of_time": "2026-07-27T00:00:00Z",
+  "split_stage": "training_split_v1",
+  "label_horizon": "1_5d",
+  "eligible_row_count": 494,
+  "windows": [
+    {
+      "split_name": "train",
+      "start_date": "2024-07-29",
+      "end_date": "2025-12-10",
+      "row_count": 345
+    },
+    {
+      "split_name": "validation",
+      "start_date": "2025-12-11",
+      "end_date": "2026-03-30",
+      "row_count": 74
+    },
+    {
+      "split_name": "test",
+      "start_date": "2026-03-31",
+      "end_date": "2026-07-20",
+      "row_count": 75
+    }
+  ],
+  "reference_actual_rates": [
+    {
+      "split_name": "train",
+      "actual_positive_rate": 0.4145
+    },
+    {
+      "split_name": "validation",
+      "actual_positive_rate": 0.473
+    },
+    {
+      "split_name": "test",
+      "actual_positive_rate": 0.5067
+    }
+  ],
+  "data_quality_flags": [
+    {
+      "code": "TRAINING_SPLIT_V1",
+      "severity": "warning",
+      "message": "El split v1 es un corte temporal simple 70/15/15 y todavía no incorpora walk-forward ni validación cruzada temporal.",
+      "blocking": false
+    }
+  ],
+  "lineage_ref": "lineage://mbrx/mbrx-2026-07-27-v1/training-split"
+}

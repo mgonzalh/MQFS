@@ -1,0 +1,85 @@
+{
+  "security_id": "mbrx",
+  "snapshot_version": "mbrx-2026-07-27-v1",
+  "as_of_time": "2026-07-27T00:00:00Z",
+  "issuer_name": {
+    "semantic_status": "observed",
+    "value": "Moleculin Biotech",
+    "source_ref": "project_doc_v1_7"
+  },
+  "ticker": {
+    "semantic_status": "observed",
+    "value": "MBRX",
+    "source_ref": "project_doc_v1_7"
+  },
+  "daily_state": {
+    "market_regime": {
+      "semantic_status": "missing",
+      "value": null
+    },
+    "liquidity_note": {
+      "semantic_status": "missing",
+      "value": null
+    },
+    "warrant_state": {
+      "semantic_status": "observed",
+      "value": "warrant_state_available",
+      "source_ref": "lineage://mbrx/mbrx-2026-07-27-v1/warrant-state"
+    },
+    "capital_structure_status": {
+      "semantic_status": "inferred",
+      "value": "elevated_warrant_overhang",
+      "source_ref": null,
+      "assumptions": [
+        "Estado resumido basado en overhang de warrants pendientes frente a common stock outstanding.",
+        "Umbral inicial heur\u00edstico: elevated si remaining_registered/common_stock_outstanding >= 0.5."
+      ],
+      "confidence_score": 0.45
+    },
+    "warrant_overhang_ratio": {
+      "semantic_status": "inferred",
+      "value": 0.7086278839348903,
+      "source_ref": null,
+      "assumptions": [
+        "El numerador usa remaining_registered_warrant_shares inferido en warrant_state v1.",
+        "El denominador usa common_stock_outstanding observado al 29 de junio de 2026."
+      ],
+      "confidence_score": 0.52
+    },
+    "common_stock_outstanding": {
+      "semantic_status": "observed",
+      "value": 7065000.0,
+      "source_ref": "sec_archive_0001659617",
+      "assumptions": [],
+      "confidence_score": 0.93
+    },
+    "funding_pressure_status": {
+      "semantic_status": "inferred",
+      "value": "presion_de_financiacion_alta",
+      "source_ref": null,
+      "assumptions": [
+        "El runway inferido cae por debajo de seis meses bajo el burn observado del trimestre.",
+        "La capacidad ATM y otras palancas existen, pero la presi\u00f3n de financiaci\u00f3n sigue siendo elevada."
+      ],
+      "confidence_score": 0.68
+    },
+    "forecast_primary_bias": {
+      "semantic_status": "inferred",
+      "value": "downside",
+      "assumptions": [
+        "El overhang de warrants es elevado frente al common stock outstanding observado.",
+        "El runway inferido cae por debajo de seis meses con el burn trimestral observado."
+      ],
+      "confidence_score": 0.62
+    }
+  },
+  "data_quality_flags": [
+    {
+      "code": "SOURCE_MISSING",
+      "severity": "warning",
+      "message": "Faltan fuentes reales de mercado y filings; se publica estado base con unknowns expl\u00edcitos.",
+      "blocking": false
+    }
+  ],
+  "lineage_ref": "lineage://mbrx/mbrx-2026-07-16-v1/state"
+}

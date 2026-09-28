@@ -1,0 +1,362 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>MQFS · Mesa de análisis</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <main class="page">
+      <header class="hero">
+        <div>
+          <p class="eyebrow">MQFS · Mesa de análisis</p>
+          <h1>Snapshot con datos reales de MBRX</h1>
+          <p class="subtle hero-subtitle">
+            Tablero ejecutivo para seguir presión de financiación, warrants, ATM y predicción táctica en un solo sitio.
+          </p>
+          <div id="heroTodayStatus" class="insight-list" style="margin-top:16px"></div>
+        </div>
+        <div class="hero-meta">
+          <span class="pill" id="snapshotVersion">cargando snapshot…</span>
+          <span class="pill muted">a fecha de <span id="asOfTime">—</span></span>
+        </div>
+      </header>
+
+      <section class="quick-nav-panel">
+        <div class="quick-nav-label">Ir rápido a</div>
+        <div class="quick-nav-meta">Última cotización: <span id="lastQuoteDate">—</span></div>
+        <div class="quick-nav-list">
+          <button class="quick-nav-chip" type="button" data-scroll-top="true">Arriba</button>
+          <button class="quick-nav-chip" type="button" data-target-section="section-next-sessions">Predicción</button>
+          <button class="quick-nav-chip" type="button" data-target-section="section-forecast">Paquete</button>
+          <button class="quick-nav-chip" type="button" data-target-section="section-treasury">Tesorería</button>
+          <button class="quick-nav-chip" type="button" data-target-section="section-market-data">Mercado</button>
+          <button class="quick-nav-chip" type="button" data-target-section="section-capital">Capital</button>
+          <button class="quick-nav-chip" type="button" data-target-section="section-watchlist">Vigilar</button>
+          <button class="quick-nav-chip" type="button" data-target-section="section-executive-memo">Memos</button>
+        </div>
+      </section>
+
+      <section class="view-mode-panel">
+        <div class="quick-nav-label">Vista</div>
+        <div class="quick-nav-list">
+          <button class="quick-nav-chip" type="button" data-view-mode="all">Completa</button>
+          <button class="quick-nav-chip active" type="button" data-view-mode="tactical">Táctica</button>
+          <button class="quick-nav-chip" type="button" data-view-mode="research">Investigación</button>
+        </div>
+      </section>
+
+      <section class="panel executive-strip" data-view-group="tactical">
+        <div class="panel-header">
+          <div>
+            <h2>Semáforo ejecutivo</h2>
+            <p class="subtle">Lectura de apertura para entender el caso en segundos.</p>
+          </div>
+          <span class="pill" id="executiveHeadline">cargando resumen…</span>
+        </div>
+        <div id="executivePressureCallout" class="insight-list" style="margin-bottom:16px"></div>
+        <div id="executivePressureShiftTimeline" class="timeline" style="margin-bottom:16px" data-view-group="secondary"></div>
+        <div class="grid grid-3" id="executiveSemaphores"></div>
+        <div id="executiveTimeline" class="executive-timeline" data-view-group="secondary"></div>
+      </section>
+
+      <section class="grid grid-4" id="summaryCards" data-view-group="tactical"></section>
+
+      <section class="panel" id="section-next-sessions" data-view-group="tactical">
+        <div class="panel-header">
+          <div>
+            <h2>Qué esperamos en las próximas sesiones</h2>
+            <p class="subtle">Lo más probable para el valor y cuándo subiría la probabilidad de más warrants.</p>
+          </div>
+        </div>
+        <div id="nextSessionsSummary" class="insight-list" style="margin-bottom:16px" data-view-group="secondary"></div>
+        <div id="nextSessionsHeadlineCards" class="grid grid-3" style="margin-bottom:16px"></div>
+        <div id="nextSessionsCards" class="grid grid-3" data-view-group="secondary"></div>
+      </section>
+
+      <section class="panel" id="section-quick-read" data-view-group="tactical">
+        <div class="panel-header">
+          <div>
+            <h2>Lectura rápida</h2>
+            <p class="subtle">Conclusiones rápidas del snapshot actual.</p>
+          </div>
+        </div>
+        <div id="quickRead" class="insight-list"></div>
+      </section>
+
+      <section class="panel" id="section-drivers" data-view-group="tactical">
+        <div class="panel-header">
+          <div>
+            <h2>Riesgos y drivers</h2>
+            <p class="subtle">Qué pesa más ahora mismo.</p>
+          </div>
+        </div>
+        <div id="driversGrid" class="grid grid-3"></div>
+      </section>
+
+      <section class="panel" id="section-ratios" data-view-group="tactical">
+        <div class="panel-header">
+          <div>
+            <h2>Ratios clave</h2>
+            <p class="subtle">Magnitudes comparables de un vistazo.</p>
+          </div>
+        </div>
+        <div id="ratioCharts" class="chart-list"></div>
+      </section>
+
+      <section class="panel" id="section-treasury" data-view-group="tactical">
+        <div class="panel-header">
+          <div>
+            <h2>Tesorería y financiación</h2>
+            <p class="subtle">Liquidez, runway y capacidad de financiación.</p>
+          </div>
+        </div>
+        <div id="atmProgressSummary" class="chart-list" style="margin-bottom:16px"></div>
+        <div id="treasuryCards" class="grid grid-3"></div>
+      </section>
+
+      <section class="panel" id="section-alerts" data-view-group="tactical">
+        <div class="panel-header">
+          <div>
+            <h2>Alertas ejecutivas</h2>
+            <p class="subtle">Lo que pide atención inmediata.</p>
+          </div>
+        </div>
+        <div id="executiveAlerts" class="insight-list"></div>
+      </section>
+
+      <section class="panel" id="section-watchlist" data-view-group="tactical">
+        <div class="panel-header">
+          <div>
+            <h2>Próximos disparadores a vigilar</h2>
+            <p class="subtle">Señales que pueden mover el caso en poco tiempo.</p>
+          </div>
+        </div>
+        <div id="watchlistCards" class="grid grid-3"></div>
+      </section>
+
+      <section class="panel" id="section-daily-monitor" data-view-group="tactical">
+        <div class="panel-header">
+          <div>
+            <h2>Plan de vigilancia diario</h2>
+            <p class="subtle">Rutina corta para saber si hay que actuar o no.</p>
+          </div>
+        </div>
+        <div id="dailyMonitorCards" class="grid grid-3"></div>
+      </section>
+
+      <section class="panel" id="section-executive-memo" data-view-group="secondary">
+        <div class="panel-header">
+          <div>
+            <h2>Memo ejecutivo</h2>
+            <p class="subtle">Resúmenes listos para copiar y enviar.</p>
+          </div>
+        </div>
+        <div class="memo-actions">
+          <button id="copyExecutiveMemo" class="action-button" type="button">Copiar memo</button>
+          <button id="downloadExecutiveMemo" class="action-button" type="button">Descargar .txt</button>
+          <span id="copyExecutiveMemoStatus" class="subtle"></span>
+        </div>
+        <textarea id="executiveMemoText" class="memo-text" readonly></textarea>
+        <div class="memo-actions" style="margin-top:16px">
+          <button id="copyExecutiveMiniMemo" class="action-button" type="button">Copiar mini memo</button>
+          <button id="downloadExecutiveMiniMemo" class="action-button" type="button">Descargar .txt</button>
+          <span id="copyExecutiveMiniMemoStatus" class="subtle"></span>
+        </div>
+        <textarea id="executiveMiniMemoText" class="memo-text" readonly></textarea>
+        <div class="memo-actions" style="margin-top:16px">
+          <button id="copyExecutiveCommitteeMemo" class="action-button" type="button">Copiar memo comité</button>
+          <button id="downloadExecutiveCommitteeMemo" class="action-button" type="button">Descargar .txt</button>
+          <span id="copyExecutiveCommitteeMemoStatus" class="subtle"></span>
+        </div>
+        <textarea id="executiveCommitteeMemoText" class="memo-text" readonly></textarea>
+        <div class="memo-actions" style="margin-top:16px">
+          <button id="copyExecutiveInvestorMemo" class="action-button" type="button">Copiar memo inversor</button>
+          <button id="downloadExecutiveInvestorMemo" class="action-button" type="button">Descargar .txt</button>
+          <span id="copyExecutiveInvestorMemoStatus" class="subtle"></span>
+        </div>
+        <textarea id="executiveInvestorMemoText" class="memo-text" readonly></textarea>
+        <div class="memo-actions" style="margin-top:16px">
+          <button id="copyAllMemos" class="action-button" type="button">Copiar todo</button>
+          <button id="downloadAllMemos" class="action-button" type="button">Descargar paquete .txt</button>
+          <span id="copyAllMemosStatus" class="subtle"></span>
+        </div>
+      </section>
+
+      <section class="panel" id="section-scenario-lab" data-view-group="secondary">
+        <div class="panel-header">
+          <div>
+            <h2>Laboratorio de escenarios</h2>
+            <p class="subtle">Simula cómo cambia el runway con más financiación.</p>
+          </div>
+        </div>
+        <div id="scenarioPresets" class="grid grid-3" style="margin-bottom:16px"></div>
+        <div class="grid grid-3">
+          <div class="card">
+            <div class="card-label">Uso de capacidad ATM</div>
+            <input id="atmRange" class="range" type="range" min="0" max="100" value="0" />
+            <div class="card-help"><span id="atmRangeValue">0%</span> de la capacidad ATM observada</div>
+          </div>
+          <div class="card">
+            <div class="card-label">Captura de warrants restantes</div>
+            <input id="warrantRange" class="range" type="range" min="0" max="100" value="0" />
+            <div class="card-help"><span id="warrantRangeValue">0%</span> de los warrants restantes</div>
+          </div>
+          <div class="card">
+            <div class="card-label">Resultado del escenario</div>
+            <div class="card-value" id="scenarioRunway">—</div>
+            <div class="card-help" id="scenarioFunding">Sin financiación adicional activada</div>
+          </div>
+        </div>
+        <div class="grid grid-3" style="margin-top:16px">
+          <div class="card">
+            <div class="card-label">Caja añadida simulada</div>
+            <div class="card-value" id="scenarioCashAdded">—</div>
+            <div class="card-help" id="scenarioCashSplit">Sin desglose todavía</div>
+          </div>
+          <div class="card">
+            <div class="card-label">Dilución potencial activada</div>
+            <div class="card-value" id="scenarioDilution">—</div>
+            <div class="card-help" id="scenarioDilutionHelp">Sin warrants activados</div>
+          </div>
+          <div class="card">
+            <div class="card-label">Lectura rápida del caso</div>
+            <div class="card-value scenario-tone" id="scenarioTone">base</div>
+            <div class="card-help" id="scenarioToneHelp">Sin financiación adicional activada</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel" id="section-forecast" data-view-group="research">
+        <div class="panel-header">
+          <div>
+            <h2>Paquete de previsión</h2>
+            <p class="subtle">Predicción táctica con el mejor resumen disponible hoy.</p>
+          </div>
+        </div>
+        <div id="forecastPredictionCallout" class="insight-list" style="margin-bottom:16px"></div>
+        <div id="forecastPredictionCards" class="grid grid-3" style="margin-bottom:16px"></div>
+        <div id="forecastConflictDetector" class="grid grid-3" style="margin-bottom:16px"></div>
+        <div id="forecastOperationalMarker" class="grid grid-3" style="margin-bottom:16px"></div>
+        <div id="forecastConvictionTimeline" class="chart-list" style="margin-bottom:16px"></div>
+        <div id="forecastPriceScenarios" class="grid grid-3" style="margin-bottom:16px"></div>
+        <div id="forecastActionPlan" class="grid grid-3" style="margin-bottom:16px"></div>
+        <div id="forecastRulesEngine" class="grid grid-3" style="margin-bottom:16px"></div>
+        <div id="forecastSignalHorizons" class="grid grid-3" style="margin-bottom:16px"></div>
+        <div id="forecastCards" class="grid grid-3"></div>
+        <div id="forecastDrivers" class="grid grid-3" style="margin-top:16px"></div>
+        <div id="forecastScenarios" class="insight-list" style="margin-top:16px"></div>
+      </section>
+
+      <section class="panel" id="section-predictive-readiness" data-view-group="research">
+        <div class="panel-header">
+          <div>
+            <h2>Ruta hacia el modelo bursátil</h2>
+            <p class="subtle">Qué falta para llegar a un modelo validado.</p>
+          </div>
+          <span class="status" id="predictiveStage">—</span>
+        </div>
+        <div id="predictiveStatusCards" class="grid grid-3"></div>
+        <div id="predictiveDatasets" class="grid grid-3" style="margin-top:16px"></div>
+        <div id="predictiveFeatures" class="grid grid-3" style="margin-top:16px"></div>
+        <div id="predictiveMilestones" class="insight-list" style="margin-top:16px"></div>
+      </section>
+
+      <section class="panel" id="section-market-data" data-view-group="research">
+        <div class="panel-header">
+          <div>
+            <h2>Base de mercado v1</h2>
+            <p class="subtle">Mercado, features y labels del snapshot actual.</p>
+          </div>
+          <span class="status" id="marketSourceStatus">—</span>
+        </div>
+        <div id="marketSummaryCards" class="grid grid-3"></div>
+        <div id="marketFeatureCards" class="grid grid-3" style="margin-top:16px"></div>
+        <div id="marketLabelCards" class="grid grid-3" style="margin-top:16px"></div>
+        <div id="trainingDatasetCards" class="grid grid-3" style="margin-top:16px"></div>
+        <div id="eventReactionCards" class="grid grid-3" style="margin-top:16px"></div>
+        <div id="sellingPressureSummary" class="insight-list" style="margin-top:16px"></div>
+        <div id="strikeAtmPressureCards" class="grid grid-3" style="margin-top:16px"></div>
+        <div id="regimeShiftCards" class="grid grid-3" style="margin-top:16px"></div>
+        <div id="executionProxyDetector" class="grid grid-3" style="margin-top:16px"></div>
+        <div id="sellingPressureTimeline" class="chart-list" style="margin-top:16px"></div>
+        <div id="trainingSplitCards" class="grid grid-3" style="margin-top:16px"></div>
+        <div id="baselineCards" class="grid grid-3" style="margin-top:16px"></div>
+        <div id="trainedModelCards" class="grid grid-3" style="margin-top:16px"></div>
+        <div id="walkForwardCards" class="grid grid-3" style="margin-top:16px"></div>
+        <div id="modelComparisonCards" class="grid grid-3" style="margin-top:16px"></div>
+        <div id="modelResearchSummary" class="insight-list" style="margin-top:16px"></div>
+        <div id="modelResearchCards" class="grid grid-3" style="margin-top:16px"></div>
+      </section>
+
+      <section class="panel" id="section-capital" data-view-group="reference">
+        <div class="panel-header">
+          <div>
+            <h2>Resumen de estructura de capital</h2>
+            <p class="subtle">Foto rápida de capital y dilución.</p>
+          </div>
+          <span class="status" id="capitalStatus">—</span>
+        </div>
+        <div class="grid grid-3" id="capitalCards"></div>
+      </section>
+
+      <section class="panel" id="section-warrants" data-view-group="reference">
+        <div class="panel-header">
+          <div>
+            <h2>Estado de warrants</h2>
+            <p class="subtle">Estado actual a partir de la evidencia disponible.</p>
+          </div>
+        </div>
+        <div class="grid grid-3" id="warrantCards"></div>
+      </section>
+
+      <section class="panel" id="section-facts" data-view-group="reference">
+        <div class="panel-header">
+          <div>
+            <h2>Hechos extraídos de filings</h2>
+            <p class="subtle">Hechos estructurados con su evidencia.</p>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Fecha</th>
+                <th>Formulario</th>
+                <th>Tipo de hecho</th>
+                <th>Valor</th>
+                <th>Estado</th>
+                <th>Evidencia</th>
+              </tr>
+            </thead>
+            <tbody id="factsTable"></tbody>
+          </table>
+        </div>
+        <div id="factDetail" class="fact-detail" style="margin-top:16px"></div>
+      </section>
+
+      <section class="panel" id="section-signals" data-view-group="reference">
+        <div class="panel-header">
+          <div>
+            <h2>Timeline de señales de filings</h2>
+            <p class="subtle">Documentos que más pueden mover el caso.</p>
+          </div>
+        </div>
+        <div id="signalsTimeline" class="timeline"></div>
+      </section>
+
+      <section class="panel" id="section-quality" data-view-group="reference">
+        <div class="panel-header">
+          <div>
+            <h2>Alertas de calidad de datos</h2>
+            <p class="subtle">Limitaciones conocidas del snapshot.</p>
+          </div>
+        </div>
+        <div id="qualityFlags" class="flags"></div>
+      </section>
+    </main>
+
+    <script src="/static/app.js?v=20260721x"></script>
+  </body>
+</html>

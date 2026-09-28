@@ -1,0 +1,180 @@
+{
+  "security_id": "mbrx",
+  "snapshot_version": "mbrx-2026-07-27-v1",
+  "as_of_time": "2026-07-27T00:00:00Z",
+  "forecast_status": "driver_based",
+  "model_stage": "structural_signal_v1",
+  "confidence_label": "medium",
+  "primary_bias": "downside",
+  "prediction_readiness": {
+    "semantic_status": "inferred",
+    "value": "pre-modelo entrenado",
+    "source_ref": null,
+    "assumptions": [
+      "La salida actual combina drivers estructurales y reglas heurísticas, no retornos entrenados sobre histórico de mercado.",
+      "Faltan series temporales de precio/volumen y backtesting para considerar el sistema como modelo predictivo validado."
+    ],
+    "confidence_score": 0.72
+  },
+  "probability_up_1_20d": {
+    "semantic_status": "inferred",
+    "value": "baja-media",
+    "source_ref": null,
+    "assumptions": [
+      "El sesgo de corto plazo se ve penalizado por runway ajustado y overhang elevado.",
+      "La cuantificación en esta versión sale de reglas heurísticas sobre drivers, no de un modelo entrenado de retornos."
+    ],
+    "confidence_score": 0.58
+  },
+  "probability_down_1_20d": {
+    "semantic_status": "inferred",
+    "value": "media-alta",
+    "source_ref": null,
+    "assumptions": [
+      "La presión financiera y la sensibilidad a dilución pesan más que los drivers de alivio en el corto plazo.",
+      "La cuantificación sigue siendo estructural y debería recalibrarse con histórico de mercado."
+    ],
+    "confidence_score": 0.6
+  },
+  "probability_up_20_60d": {
+    "semantic_status": "inferred",
+    "value": "baja-media",
+    "source_ref": null,
+    "assumptions": [
+      "A medio plazo el alivio de financiación podría cambiar materialmente la distribución.",
+      "La señal estructural sigue siendo frágil mientras no se observe mejora clara del runway."
+    ],
+    "confidence_score": 0.46
+  },
+  "probability_down_20_60d": {
+    "semantic_status": "inferred",
+    "value": "baja-media",
+    "source_ref": null,
+    "assumptions": [
+      "El horizonte medio mantiene equilibrio inestable entre presión financiera y posibles fuentes de alivio.",
+      "No hay suficiente soporte para una convicción direccional extrema en esta versión."
+    ],
+    "confidence_score": 0.46
+  },
+  "upside_probability_1_20d_pct": {
+    "semantic_status": "inferred",
+    "value": 21.8,
+    "source_ref": null,
+    "assumptions": [
+      "El sesgo de corto plazo se ve penalizado por runway ajustado y overhang elevado.",
+      "La cuantificación en esta versión sale de reglas heurísticas sobre drivers, no de un modelo entrenado de retornos."
+    ],
+    "confidence_score": 0.55
+  },
+  "downside_probability_1_20d_pct": {
+    "semantic_status": "inferred",
+    "value": 51.1,
+    "source_ref": null,
+    "assumptions": [
+      "La presión financiera y la sensibilidad a dilución pesan más que los drivers de alivio en el corto plazo.",
+      "La cuantificación sigue siendo estructural y debería recalibrarse con histórico de mercado."
+    ],
+    "confidence_score": 0.57
+  },
+  "upside_probability_20_60d_pct": {
+    "semantic_status": "inferred",
+    "value": 34.5,
+    "source_ref": null,
+    "assumptions": [
+      "A medio plazo el alivio de financiación podría cambiar materialmente la distribución.",
+      "La señal estructural sigue siendo frágil mientras no se observe mejora clara del runway."
+    ],
+    "confidence_score": 0.44
+  },
+  "downside_probability_20_60d_pct": {
+    "semantic_status": "inferred",
+    "value": 33.9,
+    "source_ref": null,
+    "assumptions": [
+      "El horizonte medio mantiene equilibrio inestable entre presión financiera y posibles fuentes de alivio.",
+      "No hay suficiente soporte para una convicción direccional extrema en esta versión."
+    ],
+    "confidence_score": 0.44
+  },
+  "horizon_1_20d": {
+    "semantic_status": "inferred",
+    "value": "sesgo bajista táctico por presión de financiación y overhang",
+    "source_ref": null,
+    "assumptions": [
+      "El overhang de warrants es elevado frente al common stock outstanding observado.",
+      "El runway inferido cae por debajo de seis meses con el burn trimestral observado."
+    ],
+    "confidence_score": 0.62
+  },
+  "horizon_20_60d": {
+    "semantic_status": "inferred",
+    "value": "resultado muy sensible a financiación adicional, ATM y monetización de warrants",
+    "source_ref": null,
+    "assumptions": [
+      "El horizonte medio depende más del acceso a financiación que de la foto estática actual.",
+      "Todavía no existe ensemble cuantitativo calibrado en esta versión."
+    ],
+    "confidence_score": 0.48
+  },
+  "driver_scorecard": [
+    {
+      "driver_id": "runway_pressure",
+      "title": "Presión por runway",
+      "directional_bias": "downside",
+      "score": -0.156,
+      "weight": 0.4,
+      "summary": "Con un runway estimado de 5.1 meses, la presión de liquidez sigue siendo un freno estructural en el corto plazo."
+    },
+    {
+      "driver_id": "warrant_overhang",
+      "title": "Overhang de warrants",
+      "directional_bias": "downside",
+      "score": -0.917,
+      "weight": 0.35,
+      "summary": "El overhang observado de warrants ronda el 70.9% del common stock outstanding y sigue condicionando la lectura de dilución."
+    },
+    {
+      "driver_id": "funding_optionality",
+      "title": "Opcionalidad de financiación",
+      "directional_bias": "upside",
+      "score": 0.838,
+      "weight": 0.25,
+      "summary": "La capacidad ATM y la monetización ya observada de warrants aportan una vía de alivio, aunque todavía no suficiente para neutralizar por completo la presión estructural."
+    }
+  ],
+  "scenarios": [
+    {
+      "scenario_id": "downside_funding_pressure",
+      "title": "Presión de financiación persistente",
+      "probability_bucket": "medium",
+      "directional_bias": "downside",
+      "summary": "Si no entra financiación adicional de forma ordenada, la presión financiera y el riesgo de dilución podrían seguir pesando sobre el precio.",
+      "semantic_status": "inferred"
+    },
+    {
+      "scenario_id": "neutral_atm_bridge",
+      "title": "Puente temporal vía ATM",
+      "probability_bucket": "medium",
+      "directional_bias": "neutral",
+      "summary": "La capacidad ATM puede aliviar parte del riesgo de liquidez, aunque con coste potencial en dilución y presión de oferta.",
+      "semantic_status": "inferred"
+    },
+    {
+      "scenario_id": "upside_warrant_plus_funding_relief",
+      "title": "Alivio combinado de warrants y financiación",
+      "probability_bucket": "low",
+      "directional_bias": "upside",
+      "summary": "Una monetización más favorable de warrants y financiación adicional podría extender runway y reducir la urgencia financiera de corto plazo.",
+      "semantic_status": "inferred"
+    }
+  ],
+  "data_quality_flags": [
+    {
+      "code": "FORECAST_PACKAGE_V1",
+      "severity": "warning",
+      "message": "Forecast package v1 basado en drivers estructurales y reglas heurísticas; todavía no usa un modelo entrenado ni backtesting de retornos.",
+      "blocking": false
+    }
+  ],
+  "lineage_ref": "lineage://mbrx/mbrx-2026-07-27-v1/forecast-package"
+}

@@ -1,0 +1,2030 @@
+{
+  "security_id": "mbrx",
+  "cik": "0001659617",
+  "snapshot_version": "mbrx-2026-07-27-v1",
+  "as_of_time": "2026-07-27T00:00:00Z",
+  "signals": [
+    {
+      "accession_number": "0001437749-25-019622",
+      "filing_date": "2025-06-06",
+      "form": "S-1/A",
+      "primary_document": "mbrx20250605_s1a.htm",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1659617/000143774925019622/mbrx20250605_s1a.htm",
+      "relevance_score": 17,
+      "matched_keywords": [
+        "atm",
+        "common_stock",
+        "dilution",
+        "exercise_price",
+        "offering",
+        "warrant"
+      ],
+      "snippet": "une 6 , 2025 Moleculin Biotech, Inc. Up to 10,869,565 Shares of Common Stock and up to 32,608,696 Accompanying Series E Warrants to Purchase up to 32,608,696 Shares of Common Stock or Up to 10,869,565 Pre-Funded Warrants to Purchase up to 10,869,5",
+      "candidate_topics": [
+        "capital_raising",
+        "dilution",
+        "warrants"
+      ],
+      "source_ref": "sec_archive_0001659617"
+    },
+    {
+      "accession_number": "0001437749-25-020105",
+      "filing_date": "2025-06-11",
+      "form": "S-1/A",
+      "primary_document": "mbrx20250606_s1a.htm",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1659617/000143774925020105/mbrx20250606_s1a.htm",
+      "relevance_score": 17,
+      "matched_keywords": [
+        "atm",
+        "common_stock",
+        "dilution",
+        "exercise_price",
+        "offering",
+        "warrant"
+      ],
+      "snippet": "ne 11 , 2025 Moleculin Biotech, Inc. Up to 10,869,565 Shares of Common Stock and up to 32,608,696 Accompanying Series E Warrants to Purchase up to 32,608,696 Shares of Common Stock or Up to 10,869,565 Pre-Funded Warrants to Purchase up to 10,869,5",
+      "candidate_topics": [
+        "capital_raising",
+        "dilution",
+        "warrants"
+      ],
+      "source_ref": "sec_archive_0001659617"
+    },
+    {
+      "accession_number": "0001437749-25-020492",
+      "filing_date": "2025-06-16",
+      "form": "S-1/A",
+      "primary_document": "mbrx20250613_s1a.htm",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1659617/000143774925020492/mbrx20250613_s1a.htm",
+      "relevance_score": 17,
+      "matched_keywords": [
+        "atm",
+        "common_stock",
+        "dilution",
+        "exercise_price",
+        "offering",
+        "warrant"
+      ],
+      "snippet": "ne 16 , 2025 Moleculin Biotech, Inc. Up to 10,869,565 Shares of Common Stock and up to 32,608,696 Accompanying Series E Warrants to Purchase up to 32,608,696 Shares of Common Stock or Up to 10,869,565 Pre-Funded Warrants to Purchase up to 10,869,5",
+      "candidate_topics": [
+        "capital_raising",
+        "dilution",
+        "warrants"
+      ],
+      "source_ref": "sec_archive_0001659617"
+    },
+    {
+      "accession_number": "0001437749-25-020979",
+      "filing_date": "2025-06-23",
+      "form": "424B4",
+      "primary_document": "mbrx20250618_424b4.htm",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1659617/000143774925020979/mbrx20250618_424b4.htm",
+      "relevance_score": 17,
+      "matched_keywords": [
+        "atm",
+        "common_stock",
+        "dilution",
+        "exercise_price",
+        "offering",
+        "warrant"
+      ],
+      "snippet": "gistration No. 333-287727 Moleculin Biotech, Inc. 9,972,026 Shares of Common Stock and 29,916,078 Accompanying Series E Warrants to Purchase up to 29,916,078 Shares of Common Stock 6,107,974 Pre-Funded Warrants to Purchase up to 6,107,974 Shares o",
+      "candidate_topics": [
+        "capital_raising",
+        "dilution",
+        "warrants"
+      ],
+      "source_ref": "sec_archive_0001659617"
+    },
+    {
+      "accession_number": "0001437749-25-022604",
+      "filing_date": "2025-07-11",
+      "form": "424B5",
+      "primary_document": "mbrx20250629_424b5.htm",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1659617/000143774925022604/mbrx20250629_424b5.htm",
+      "relevance_score": 17,
+      "matched_keywords": [
+        "atm",
+        "common_stock",
+        "dilution",
+        "exercise_price",
+        "offering",
+        "warrant"
+      ],
+      "snippet": "DS 3 DESCRIPTION OF COMMON STOCK 3 DESCRIPTION OF PREFERRED STOCK 5 DESCRIPTION OF DEBT SECURITIES 5 DESCRIPTION OF THE WARRANTS 12 DESCRIPTION OF UNITS 13 PLAN OF DISTRIBUTION 14 LEGAL MATTERS 16 EXPERTS 16 Table of Contents ABOUT THIS PROSPECTUS",
+      "candidate_topics": [
+        "capital_raising",
+        "dilution",
+        "warrants"
+      ],
+      "source_ref": "sec_archive_0001659617"
+    },
+    {
+      "accession_number": "0001437749-25-029526",
+      "filing_date": "2025-09-19",
+      "form": "S-3",
+      "primary_document": "mbrx20250916_s3.htm",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1659617/000143774925029526/mbrx20250916_s3.htm",
+      "relevance_score": 17,
+      "matched_keywords": [
+        "atm",
+        "common_stock",
+        "dilution",
+        "exercise_price",
+        "offering",
+        "warrant"
+      ],
+      "snippet": "s under the caption “Selling Stockholders,” of up to 64,864,864 shares of our common stock upon the exercise of certain warrants with an exercise price of $0.55 per share (the “Warrants”) issued to the Selling Stockholders in a warrant inducement",
+      "candidate_topics": [
+        "capital_raising",
+        "dilution",
+        "warrants"
+      ],
+      "source_ref": "sec_archive_0001659617"
+    },
+    {
+      "accession_number": "0001437749-25-030492",
+      "filing_date": "2025-10-03",
+      "form": "424B3",
+      "primary_document": "mbrx20251001_424b3.htm",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1659617/000143774925030492/mbrx20251001_424b3.htm",
+      "relevance_score": 17,
+      "matched_keywords": [
+        "atm",
+        "common_stock",
+        "dilution",
+        "exercise_price",
+        "offering",
+        "warrant"
+      ],
+      "snippet": "s under the caption “Selling Stockholders,” of up to 64,864,864 shares of our common stock upon the exercise of certain warrants with an exercise price of $0.55 per share (the “Warrants”) issued to the Selling Stockholders in a warrant inducement",
+      "candidate_topics": [
+        "capital_raising",
+        "dilution",
+        "warrants"
+      ],
+      "source_ref": "sec_archive_0001659617"
+    },
+    {
+      "accession_number": "0001437749-25-038703",
+      "filing_date": "2025-12-23",
+      "form": "S-3",
+      "primary_document": "mbrx20251217_s3.htm",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1659617/000143774925038703/mbrx20251217_s3.htm",
+      "relevance_score": 17,
+      "matched_keywords": [
+        "atm",
+        "common_stock",
+        "dilution",
+        "exercise_price",
+        "offering",
+        "warrant"
+      ],
+      "snippet": "us under the caption “Selling Stockholders,” of up to 2,610,823 shares of our common stock upon the exercise of certain warrants with an exercise price of $3.90 per share (the “Warrants”) issued to the Selling Stockholders in a warrant inducement",
+      "candidate_topics": [
+        "capital_raising",
+        "dilution",
+        "warrants"
+      ],
+      "source_ref": "sec_archive_0001659617"
+    },
+    {
+      "accession_number": "0001437749-26-010079",
+      "filing_date": "2026-03-27",
+      "form": "S-3",
+      "primary_document": "mbrx20260315_s3.htm",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1659617/000143774926010079/mbrx20260315_s3.htm",
+      "relevance_score": 17,
+      "matched_keywords": [
+        "atm",
+        "common_stock",
+        "dilution",
+        "exercise_price",
+        "offering",
+        "warrant"
+      ],
+      "snippet": "us under the caption “Selling Stockholders,” of up to 6,367,956 shares of our common stock upon the exercise of certain warrants with an exercise price of $2.3976 per share (the “Warrants”) issued to the Selling Stockholders in a warrant inducemen",
+      "candidate_topics": [
+        "capital_raising",
+        "dilution",
+        "warrants"
+      ],
+      "source_ref": "sec_archive_0001659617"
+    },
+    {
+      "accession_number": "0001437749-26-012262",
+      "filing_date": "2026-04-14",
+      "form": "424B3",
+      "primary_document": "mbrx20260409_424b3.htm",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1659617/000143774926012262/mbrx20260409_424b3.htm",
+      "relevance_score": 17,
+      "matched_keywords": [
+        "atm",
+        "common_stock",
+        "dilution",
+        "exercise_price",
+        "offering",
+        "warrant"
+      ],
+      "snippet": "us under the caption “Selling Stockholders,” of up to 6,367,956 shares of our common stock upon the exercise of certain warrants with an exercise price of $2.3976 per share (the “Warrants”) issued to the Selling Stockholders in a warrant inducemen",
+      "candidate_topics": [
+        "capital_raising",
+        "dilution",
+        "warrants"
+      ],
+      "source_ref": "sec_archive_0001659617"
+    },
+    {
+      "accession_number": "0001437749-25-026225",
+      "filing_date": "2025-08-12",
+      "form": "10-Q",
+      "primary_document": "mbrx20250630_10q.htm",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1659617/000143774925026225/mbrx20250630_10q.htm",
+      "relevance_score": 16,
+      "matched_keywords": [
+        "atm",
+        "common_stock",
+        "dilution",
+        "exercise_price",
+        "offering",
+        "warrant"
+      ],
+      "snippet": "arningsMember 2024-12-31 0001659617 us-gaap:AccumulatedOtherComprehensiveIncomeMember 2024-12-31 0001659617 mbrx:SeriesCWarrantsIn2025WarrantInducementOfferLetterMember 2025-03-31 0001659617 us-gaap:CommonStockMember 2025-01-01 2025-03-31 00016596",
+      "candidate_topics": [
+        "capital_raising",
+        "dilution",
+        "warrants"
+      ],
+      "source_ref": "sec_archive_0001659617"
+    },
+    {
+      "accession_number": "0001437749-25-034839",
+      "filing_date": "2025-11-13",
+      "form": "10-Q",
+      "primary_document": "mbrx20250930_10q.htm",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1659617/000143774925034839/mbrx20250930_10q.htm",
+      "relevance_score": 16,
+      "matched_keywords": [
+        "atm",
+        "common_stock",
+        "dilution",
+        "exercise_price",
+        "offering",
+        "warrant"
+      ],
+      "snippet": "cInvestigationMember 2024-07-01 2024-09-30 0001659617 mbrx:SecInvestigationMember 2024-01-01 2024-09-30 0001659617 mbrx:WarrantLiabilityMember us-gaap:FairValueMeasurementsRecurringMember 2025-09-30 0001659617 us-gaap:FairValueInputsLevel1Member m",
+      "candidate_topics": [
+        "capital_raising",
+        "dilution",
+        "warrants"
+      ],
+      "source_ref": "sec_archive_0001659617"
+    },
+    {
+      "accession_number": "0001437749-26-008841",
+      "filing_date": "2026-03-18",
+      "form": "10-K",
+      "primary_document": "mbrx20251231_10k.htm",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1659617/000143774926008841/mbrx20251231_10k.htm",
+      "relevance_score": 16,
+      "matched_keywords": [
+        "atm",
+        "common_stock",
+        "dilution",
+        "exercise_price",
+        "offering",
+        "warrant"
+      ],
+      "snippet": "ividend, recapitalization or otherwise) its outstanding shares of its common stock into a smaller number of shares, the warrant exercise price is proportionately reduced and the number of shares under outstanding warrants is proportionately increa",
+      "candidate_topics": [
+        "capital_raising",
+        "dilution",
+        "warrants"
+      ],
+      "source_ref": "sec_archive_0001659617"
+    },
+    {
+      "accession_number": "0001437749-26-017034",
+      "filing_date": "2026-05-14",
+      "form": "10-Q",
+      "primary_document": "mbrx20260331_10q.htm",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1659617/000143774926017034/mbrx20260331_10q.htm",
+      "relevance_score": 16,
+      "matched_keywords": [
+        "atm",
+        "common_stock",
+        "dilution",
+        "exercise_price",
+        "offering",
+        "warrant"
+      ],
+      "snippet": "01659617 2025-06-27 0001659617 2025-12-15 0001659617 mbrx:ReverseStockSplitMember 2025-12-01 2025-12-01 0001659617 mbrx:WarrantLiabilityMember us-gaap:FairValueMeasurementsRecurringMember 2026-03-31 0001659617 us-gaap:FairValueInputsLevel1Member m",
+      "candidate_topics": [
+        "capital_raising",
+        "dilution",
+        "warrants"
+      ],
+      "source_ref": "sec_archive_0001659617"
+    },
+    {
+      "accession_number": "0001437749-25-021062",
+      "filing_date": "2025-06-23",
+      "form": "8-K",
+      "primary_document": "mbrx20250621_8k.htm",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1659617/000143774925021062/mbrx20250621_8k.htm",
+      "relevance_score": 14,
+      "matched_keywords": [
+        "atm",
+        "common_stock",
+        "dilution",
+        "exercise_price",
+        "offering",
+        "warrant"
+      ],
+      "snippet": "2,026 shares (the “Shares”) of the Company’s common stock, par value $0.001 per share (“Common Stock”); (ii) pre-funded warrants to purchase up to an aggregate of 6,107,974 shares of Common Stock (the “Pre-Funded Warrants”); and (iii) Series E War",
+      "candidate_topics": [
+        "capital_raising",
+        "dilution",
+        "warrants"
+      ],
+      "source_ref": "sec_archive_0001659617"
+    },
+    {
+      "accession_number": "0001437749-25-021447",
+      "filing_date": "2025-06-27",
+      "form": "PRE 14A",
+      "primary_document": "mbrx20250623_pre14a.htm",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1659617/000143774925021447/mbrx20250623_pre14a.htm",
+      "relevance_score": 13,
+      "matched_keywords": [
+        "atm",
+        "common_stock",
+        "dilution",
+        "exercise_price",
+        "offering",
+        "warrant"
+      ],
+      "snippet": "ng Rule 5635(d), to approve the issuance of up to 6,542,058 shares of Company common stock upon the exercise of certain warrants issued on February 26, 2025 in a private placement. 6. To approve, for purposes complying with Nasdaq Listing Rule 563",
+      "candidate_topics": [
+        "capital_raising",
+        "dilution",
+        "warrants"
+      ],
+      "source_ref": "sec_archive_0001659617"
+    },
+    {
+      "accession_number": "0001437749-25-022352",
+      "filing_date": "2025-07-08",
+      "form": "DEF 14A",
+      "primary_document": "mbrx20250630_def14a.htm",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1659617/000143774925022352/mbrx20250630_def14a.htm",
+      "relevance_score": 13,
+      "matched_keywords": [
+        "atm",
+        "common_stock",
+        "dilution",
+        "exercise_price",
+        "offering",
+        "warrant"
+      ],
+      "snippet": "ng Rule 5635(d), to approve the issuance of up to 6,542,058 shares of Company common stock upon the exercise of certain warrants issued on February 26, 2025 in a private placement. 6. To approve, for purposes complying with Nasdaq Listing Rule 563",
+      "candidate_topics": [
+        "capital_raising",
+        "dilution",
+        "warrants"
+      ],
+      "source_ref": "sec_archive_0001659617"
+    },
+    {
+      "accession_number": "0001437749-25-027975",
+      "filing_date": "2025-08-29",
+      "form": "8-K",
+      "primary_document": "mbrx20250828_8k.htm",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1659617/000143774925027975/mbrx20250828_8k.htm",
+      "relevance_score": 12,
+      "matched_keywords": [
+        "common_stock",
+        "dilution",
+        "exercise_price",
+        "offering",
+        "warrant"
+      ],
+      "snippet": "1 Entry into a Material Definitive Agreement On August 27, 2025, Moleculin Biotech, Inc. (the “Company”) entered into a warrant exercise inducement offer letter (the “Inducement Letter”) with holders of certain existing warrants (the “Holders”) to",
+      "candidate_topics": [
+        "capital_raising",
+        "dilution",
+        "warrants"
+      ],
+      "source_ref": "sec_archive_0001659617"
+    },
+    {
+      "accession_number": "0001437749-25-036488",
+      "filing_date": "2025-11-28",
+      "form": "8-K",
+      "primary_document": "mbrx20251124_8k.htm",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1659617/000143774925036488/mbrx20251124_8k.htm",
+      "relevance_score": 12,
+      "matched_keywords": [
+        "atm",
+        "common_stock",
+        "dilution",
+        "exercise_price",
+        "warrant"
+      ],
+      "snippet": "mber of shares issuable upon the exercise or vesting of all outstanding stock options, restricted stock unit awards and warrants, which will result in a proportional decrease in the number of shares of the Company’s common stock reserved for issua",
+      "candidate_topics": [
+        "capital_raising",
+        "dilution",
+        "warrants"
+      ],
+      "source_ref": "sec_archive_0001659617"
+    },
+    {
+      "accession_number": "0001437749-25-037414",
+      "filing_date": "2025-12-10",
+      "form": "8-K",
+      "primary_document": "mbrx20251210_8k.htm",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1659617/000143774925037414/mbrx20251210_8k.htm",
+      "relevance_score": 12,
+      "matched_keywords": [
+        "common_stock",
+        "dilution",
+        "exercise_price",
+        "offering",
+        "warrant"
+      ],
+      "snippet": "1 Entry into a Material Definitive Agreement. On December 9, 2025, Moleculin Biotech, Inc. (the “Company”) entered into warrant exercise inducement offer letters (the “Inducement Letters”) with: (i) the holder of existing Series C warrants and Ser",
+      "candidate_topics": [
+        "capital_raising",
+        "dilution",
+        "warrants"
+      ],
+      "source_ref": "sec_archive_0001659617"
+    },
+    {
+      "accession_number": "0001437749-25-038478",
+      "filing_date": "2025-12-22",
+      "form": "8-K",
+      "primary_document": "mbrx20251221_8k.htm",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1659617/000143774925038478/mbrx20251221_8k.htm",
+      "relevance_score": 12,
+      "matched_keywords": [
+        "atm",
+        "common_stock",
+        "dilution",
+        "exercise_price",
+        "warrant"
+      ],
+      "snippet": "to a Material Definitive Agreement. On December 21, 2025, Moleculin Biotech, Inc. (the “Company”) entered into separate warrant amendment agreements (collectively, the “Warrant Amendment”) with the holders of the Company’s Series E warrants (the “",
+      "candidate_topics": [
+        "capital_raising",
+        "dilution",
+        "warrants"
+      ],
+      "source_ref": "sec_archive_0001659617"
+    },
+    {
+      "accession_number": "0001437749-26-004800",
+      "filing_date": "2026-02-20",
+      "form": "8-K",
+      "primary_document": "mbrx20260219_8k.htm",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1659617/000143774926004800/mbrx20260219_8k.htm",
+      "relevance_score": 12,
+      "matched_keywords": [
+        "common_stock",
+        "dilution",
+        "exercise_price",
+        "offering",
+        "warrant"
+      ],
+      "snippet": "Entry into a Material Definitive Agreement. On February 19, 2026, Moleculin Biotech, Inc. (the “Company”) entered into warrant exercise inducement offer letters (each, an “Inducement Letter”) with holders of certain existing warrants (the “Holder",
+      "candidate_topics": [
+        "capital_raising",
+        "dilution",
+        "warrants"
+      ],
+      "source_ref": "sec_archive_0001659617"
+    },
+    {
+      "accession_number": "0001437749-26-012273",
+      "filing_date": "2026-04-14",
+      "form": "10-K/A",
+      "primary_document": "mbrx20251231_10ka.htm",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1659617/000143774926012273/mbrx20251231_10ka.htm",
+      "relevance_score": 12,
+      "matched_keywords": [
+        "common_stock",
+        "dilution",
+        "exercise_price",
+        "warrant"
+      ],
+      "snippet": "ting and dispositive power over the shares held by AnnaMed, Inc. Also includes 251,007 shares issuable upon exercise of warrants and 3,402 shares underlying options exercisable within 60 days of March 31, 2026. (3) Includes 100,159 shares issuable",
+      "candidate_topics": [
+        "dilution",
+        "warrants"
+      ],
+      "source_ref": "sec_archive_0001659617"
+    },
+    {
+      "accession_number": "0001437749-25-020106",
+      "filing_date": "2025-06-11",
+      "form": "CORRESP",
+      "primary_document": "filename1.htm",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1659617/000143774925020106/filename1.htm",
+      "relevance_score": 11,
+      "matched_keywords": [
+        "common_stock",
+        "dilution",
+        "exercise_price",
+        "offering",
+        "warrant"
+      ],
+      "snippet": "t future issuances of your capital stock in the near term may result in triggering the reset provision in your Series E Warrants and increase the number of shares of common stock underlying each warrant. RESPONSE: The “Risk Factors” section in the",
+      "candidate_topics": [
+        "capital_raising",
+        "dilution",
+        "warrants"
+      ],
+      "source_ref": "sec_archive_0001659617"
+    },
+    {
+      "accession_number": "0001437749-25-020495",
+      "filing_date": "2025-06-16",
+      "form": "CORRESP",
+      "primary_document": "filename1.htm",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1659617/000143774925020495/filename1.htm",
+      "relevance_score": 11,
+      "matched_keywords": [
+        "common_stock",
+        "dilution",
+        "exercise_price",
+        "offering",
+        "warrant"
+      ],
+      "snippet": "deficiency. In light of your current stock price, the dilution from this offering, and the floor price for the Series E warrant reset, please add a risk factor addressing the potential for a continued listing deficiency related to your bid price.",
+      "candidate_topics": [
+        "capital_raising",
+        "dilution",
+        "warrants"
+      ],
+      "source_ref": "sec_archive_0001659617"
+    },
+    {
+      "accession_number": "0001437749-25-028486",
+      "filing_date": "2025-09-05",
+      "form": "PRE 14A",
+      "primary_document": "mbrx20250904_pre14a.htm",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1659617/000143774925028486/mbrx20250904_pre14a.htm",
+      "relevance_score": 11,
+      "matched_keywords": [
+        "common_stock",
+        "dilution",
+        "exercise_price",
+        "offering",
+        "warrant"
+      ],
+      "snippet": "g Rule 5635(d), to approve the issuance of up to 64,864,864 shares of Company common stock upon the exercise of certain warrants issued on August 28, 2025 in a private placement (the “ Nasdaq Proposal ”). 2. Proposal 2. To approve an amendment to",
+      "candidate_topics": [
+        "capital_raising",
+        "dilution",
+        "warrants"
+      ],
+      "source_ref": "sec_archive_0001659617"
+    },
+    {
+      "accession_number": "0001437749-25-029070",
+      "filing_date": "2025-09-15",
+      "form": "DEF 14A",
+      "primary_document": "mbrx20250908_def14a.htm",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1659617/000143774925029070/mbrx20250908_def14a.htm",
+      "relevance_score": 11,
+      "matched_keywords": [
+        "common_stock",
+        "dilution",
+        "exercise_price",
+        "offering",
+        "warrant"
+      ],
+      "snippet": "g Rule 5635(d), to approve the issuance of up to 64,864,864 shares of Company common stock upon the exercise of certain warrants issued on August 28, 2025 in a private placement (the “ Nasdaq Proposal ”). 2. Proposal 2. To approve an amendment to",
+      "candidate_topics": [
+        "capital_raising",
+        "dilution",
+        "warrants"
+      ],
+      "source_ref": "sec_archive_0001659617"
+    },
+    {
+      "accession_number": "0001437749-25-038449",
+      "filing_date": "2025-12-19",
+      "form": "PRE 14A",
+      "primary_document": "mbrx20251212_pre14a.htm",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1659617/000143774925038449/mbrx20251212_pre14a.htm",
+      "relevance_score": 11,
+      "matched_keywords": [
+        "common_stock",
+        "dilution",
+        "exercise_price",
+        "offering",
+        "warrant"
+      ],
+      "snippet": "ng Rule 5635(d), to approve the issuance of up to 2,610,823 shares of Company common stock upon the exercise of certain warrants issued on December 11, 2025 in a private placement (the “ Nasdaq Proposal ”). 2. Proposal 2. To approve an amendment t",
+      "candidate_topics": [
+        "capital_raising",
+        "dilution",
+        "warrants"
+      ],
+      "source_ref": "sec_archive_0001659617"
+    },
+    {
+      "accession_number": "0001437749-25-038570",
+      "filing_date": "2025-12-22",
+      "form": "PRER14A",
+      "primary_document": "mbrx-20251231.htm",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1659617/000143774925038570/mbrx-20251231.htm",
+      "relevance_score": 11,
+      "matched_keywords": [
+        "common_stock",
+        "dilution",
+        "exercise_price",
+        "offering",
+        "warrant"
+      ],
+      "snippet": "ng Rule 5635(d), to approve the issuance of up to 2,610,823 shares of Company common stock upon the exercise of certain warrants issued on December 11, 2025 in a private placement (the “ Nasdaq Proposal ”). 2. Proposal 2. To approve an amendment t",
+      "candidate_topics": [
+        "capital_raising",
+        "dilution",
+        "warrants"
+      ],
+      "source_ref": "sec_archive_0001659617"
+    },
+    {
+      "accession_number": "0001437749-25-038686",
+      "filing_date": "2025-12-23",
+      "form": "424B5",
+      "primary_document": "mbrx20251222_424b5.htm",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1659617/000143774925038686/mbrx20251222_424b5.htm",
+      "relevance_score": 11,
+      "matched_keywords": [
+        "atm",
+        "common_stock",
+        "offering"
+      ],
+      "snippet": "ed July 1, 2024) Moleculin Biotech, Inc. Up to $8,200,000 Common Stock We have previously entered into an At The Market Offering Agreement (“ATM Agreement”) with Roth Capital Partners, LLC (“Roth”) relating to shares of our common stock offered by",
+      "candidate_topics": [
+        "capital_raising",
+        "dilution"
+      ],
+      "source_ref": "sec_archive_0001659617"
+    },
+    {
+      "accession_number": "0001437749-26-000078",
+      "filing_date": "2026-01-02",
+      "form": "DEF 14A",
+      "primary_document": "mbrx20251229_def14a.htm",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1659617/000143774926000078/mbrx20251229_def14a.htm",
+      "relevance_score": 11,
+      "matched_keywords": [
+        "common_stock",
+        "dilution",
+        "exercise_price",
+        "offering",
+        "warrant"
+      ],
+      "snippet": "ng Rule 5635(d), to approve the issuance of up to 2,610,823 shares of Company common stock upon the exercise of certain warrants issued on December 11, 2025 in a private placement (the “ Nasdaq Proposal ”). 2. Proposal 2. To approve an amendment t",
+      "candidate_topics": [
+        "capital_raising",
+        "dilution",
+        "warrants"
+      ],
+      "source_ref": "sec_archive_0001659617"
+    },
+    {
+      "accession_number": "0001437749-26-005854",
+      "filing_date": "2026-02-26",
+      "form": "PRE 14A",
+      "primary_document": "mbrx20260219_pre14a.htm",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1659617/000143774926005854/mbrx20260219_pre14a.htm",
+      "relevance_score": 11,
+      "matched_keywords": [
+        "common_stock",
+        "dilution",
+        "exercise_price",
+        "offering",
+        "warrant"
+      ],
+      "snippet": "ng Rule 5635(d), to approve the issuance of up to 6,367,956 shares of Company common stock upon the exercise of certain warrants issued on February 20, 2026 in a private placement (the “ Nasdaq Proposal ”). 2. Proposal 2. To approve an amendment t",
+      "candidate_topics": [
+        "capital_raising",
+        "dilution",
+        "warrants"
+      ],
+      "source_ref": "sec_archive_0001659617"
+    },
+    {
+      "accession_number": "0001437749-26-007331",
+      "filing_date": "2026-03-09",
+      "form": "DEF 14A",
+      "primary_document": "mbrx20260304_def14a.htm",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1659617/000143774926007331/mbrx20260304_def14a.htm",
+      "relevance_score": 11,
+      "matched_keywords": [
+        "common_stock",
+        "dilution",
+        "exercise_price",
+        "offering",
+        "warrant"
+      ],
+      "snippet": "ng Rule 5635(d), to approve the issuance of up to 6,367,956 shares of Company common stock upon the exercise of certain warrants issued on February 20, 2026 in a private placement (the “ Nasdaq Proposal ”). 2. Proposal 2. To approve an amendment t",
+      "candidate_topics": [
+        "capital_raising",
+        "dilution",
+        "warrants"
+      ],
+      "source_ref": "sec_archive_0001659617"
+    },
+    {
+      "accession_number": "0001437749-25-021051",
+      "filing_date": "2025-06-23",
+      "form": "4",
+      "primary_document": "xslF345X05/rdgdoc.xml",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1659617/000143774925021051/xslF345X05/rdgdoc.xml",
+      "relevance_score": 10,
+      "matched_keywords": [
+        "common_stock",
+        "exercise_price",
+        "offering",
+        "warrant"
+      ],
+      "snippet": "$ 0.37 (5) 287,587 D Table II - Derivative Securities Acquired, Disposed of, or Beneficially Owned (e.g., puts, calls, warrants, options, convertible securities) 1. Title of Derivative Security (Instr. 3) 2. Conversion or Exercise Price of Deriva",
+      "candidate_topics": [
+        "capital_raising",
+        "dilution",
+        "warrants"
+      ],
+      "source_ref": "sec_archive_0001659617"
+    },
+    {
+      "accession_number": "0001437749-25-021050",
+      "filing_date": "2025-06-23",
+      "form": "4",
+      "primary_document": "xslF345X05/rdgdoc.xml",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1659617/000143774925021050/xslF345X05/rdgdoc.xml",
+      "relevance_score": 10,
+      "matched_keywords": [
+        "common_stock",
+        "exercise_price",
+        "offering",
+        "warrant"
+      ],
+      "snippet": "$ 0.37 (5) 743,607 D Table II - Derivative Securities Acquired, Disposed of, or Beneficially Owned (e.g., puts, calls, warrants, options, convertible securities) 1. Title of Derivative Security (Instr. 3) 2. Conversion or Exercise Price of Deriva",
+      "candidate_topics": [
+        "capital_raising",
+        "dilution",
+        "warrants"
+      ],
+      "source_ref": "sec_archive_0001659617"
+    },
+    {
+      "accession_number": "0001437749-25-022606",
+      "filing_date": "2025-07-11",
+      "form": "8-K",
+      "primary_document": "mbrx20250711_8k.htm",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1659617/000143774925022606/mbrx20250711_8k.htm",
+      "relevance_score": 10,
+      "matched_keywords": [
+        "atm",
+        "common_stock",
+        "dilution",
+        "offering"
+      ],
+      "snippet": "Material Definitive Agreement. On July 11, 2025, Moleculin Biotech, Inc. (the “Company”), entered into an At The Market Offering Agreement (the “ATM Agreement”) with Roth Capital Partners, LLC (“Roth Capital”). Pursuant to the terms of the ATM Agre",
+      "candidate_topics": [
+        "capital_raising",
+        "dilution"
+      ],
+      "source_ref": "sec_archive_0001659617"
+    },
+    {
+      "accession_number": "0001437749-25-020803",
+      "filing_date": "2025-06-18",
+      "form": "4",
+      "primary_document": "xslF345X05/rdgdoc.xml",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1659617/000143774925020803/xslF345X05/rdgdoc.xml",
+      "relevance_score": 8,
+      "matched_keywords": [
+        "common_stock",
+        "exercise_price",
+        "warrant"
+      ],
+      "snippet": ") D $ 0.6852 11,993 D Table II - Derivative Securities Acquired, Disposed of, or Beneficially Owned (e.g., puts, calls, warrants, options, convertible securities) 1. Title of Derivative Security (Instr. 3) 2. Conversion or Exercise Price of Deriva",
+      "candidate_topics": [
+        "dilution",
+        "warrants"
+      ],
+      "source_ref": "sec_archive_0001659617"
+    },
+    {
+      "accession_number": "0001437749-25-020802",
+      "filing_date": "2025-06-18",
+      "form": "4",
+      "primary_document": "xslF345X05/rdgdoc.xml",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1659617/000143774925020802/xslF345X05/rdgdoc.xml",
+      "relevance_score": 8,
+      "matched_keywords": [
+        "common_stock",
+        "exercise_price",
+        "warrant"
+      ],
+      "snippet": ") D $ 0.6852 58,296 D Table II - Derivative Securities Acquired, Disposed of, or Beneficially Owned (e.g., puts, calls, warrants, options, convertible securities) 1. Title of Derivative Security (Instr. 3) 2. Conversion or Exercise Price of Deriva",
+      "candidate_topics": [
+        "dilution",
+        "warrants"
+      ],
+      "source_ref": "sec_archive_0001659617"
+    },
+    {
+      "accession_number": "0001437749-25-021049",
+      "filing_date": "2025-06-23",
+      "form": "4",
+      "primary_document": "xslF345X05/rdgdoc.xml",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1659617/000143774925021049/xslF345X05/rdgdoc.xml",
+      "relevance_score": 8,
+      "matched_keywords": [
+        "common_stock",
+        "exercise_price",
+        "warrant"
+      ],
+      "snippet": "2) D $ 0.267 10,152 D Table II - Derivative Securities Acquired, Disposed of, or Beneficially Owned (e.g., puts, calls, warrants, options, convertible securities) 1. Title of Derivative Security (Instr. 3) 2. Conversion or Exercise Price of Deriva",
+      "candidate_topics": [
+        "dilution",
+        "warrants"
+      ],
+      "source_ref": "sec_archive_0001659617"
+    },
+    {
+      "accession_number": "0001437749-25-033684",
+      "filing_date": "2025-11-06",
+      "form": "4",
+      "primary_document": "xslF345X05/rdgdoc.xml",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1659617/000143774925033684/xslF345X05/rdgdoc.xml",
+      "relevance_score": 8,
+      "matched_keywords": [
+        "common_stock",
+        "exercise_price",
+        "warrant"
+      ],
+      "snippet": "2) D $ 0.497 16,771 D Table II - Derivative Securities Acquired, Disposed of, or Beneficially Owned (e.g., puts, calls, warrants, options, convertible securities) 1. Title of Derivative Security (Instr. 3) 2. Conversion or Exercise Price of Deriva",
+      "candidate_topics": [
+        "dilution",
+        "warrants"
+      ],
+      "source_ref": "sec_archive_0001659617"
+    },
+    {
+      "accession_number": "0001437749-25-033683",
+      "filing_date": "2025-11-06",
+      "form": "4",
+      "primary_document": "xslF345X05/rdgdoc.xml",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1659617/000143774925033683/xslF345X05/rdgdoc.xml",
+      "relevance_score": 8,
+      "matched_keywords": [
+        "common_stock",
+        "exercise_price",
+        "warrant"
+      ],
+      "snippet": ") D $ 0.497 765,356 D Table II - Derivative Securities Acquired, Disposed of, or Beneficially Owned (e.g., puts, calls, warrants, options, convertible securities) 1. Title of Derivative Security (Instr. 3) 2. Conversion or Exercise Price of Deriva",
+      "candidate_topics": [
+        "dilution",
+        "warrants"
+      ],
+      "source_ref": "sec_archive_0001659617"
+    },
+    {
+      "accession_number": "0001437749-25-033682",
+      "filing_date": "2025-11-06",
+      "form": "4",
+      "primary_document": "xslF345X05/rdgdoc.xml",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1659617/000143774925033682/xslF345X05/rdgdoc.xml",
+      "relevance_score": 8,
+      "matched_keywords": [
+        "common_stock",
+        "exercise_price",
+        "warrant"
+      ],
+      "snippet": ") D $ 0.497 303,189 D Table II - Derivative Securities Acquired, Disposed of, or Beneficially Owned (e.g., puts, calls, warrants, options, convertible securities) 1. Title of Derivative Security (Instr. 3) 2. Conversion or Exercise Price of Deriva",
+      "candidate_topics": [
+        "dilution",
+        "warrants"
+      ],
+      "source_ref": "sec_archive_0001659617"
+    },
+    {
+      "accession_number": "0001437749-25-035186",
+      "filing_date": "2025-11-14",
+      "form": "4",
+      "primary_document": "xslF345X05/rdgdoc.xml",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1659617/000143774925035186/xslF345X05/rdgdoc.xml",
+      "relevance_score": 8,
+      "matched_keywords": [
+        "common_stock",
+        "exercise_price",
+        "warrant"
+      ],
+      "snippet": "ount (A) or (D) Price Table II - Derivative Securities Acquired, Disposed of, or Beneficially Owned (e.g., puts, calls, warrants, options, convertible securities) 1. Title of Derivative Security (Instr. 3) 2. Conversion or Exercise Price of Deriva",
+      "candidate_topics": [
+        "dilution",
+        "warrants"
+      ],
+      "source_ref": "sec_archive_0001659617"
+    },
+    {
+      "accession_number": "0001437749-25-035184",
+      "filing_date": "2025-11-14",
+      "form": "4",
+      "primary_document": "xslF345X05/rdgdoc.xml",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1659617/000143774925035184/xslF345X05/rdgdoc.xml",
+      "relevance_score": 8,
+      "matched_keywords": [
+        "common_stock",
+        "exercise_price",
+        "warrant"
+      ],
+      "snippet": "ount (A) or (D) Price Table II - Derivative Securities Acquired, Disposed of, or Beneficially Owned (e.g., puts, calls, warrants, options, convertible securities) 1. Title of Derivative Security (Instr. 3) 2. Conversion or Exercise Price of Deriva",
+      "candidate_topics": [
+        "dilution",
+        "warrants"
+      ],
+      "source_ref": "sec_archive_0001659617"
+    },
+    {
+      "accession_number": "0001437749-25-035182",
+      "filing_date": "2025-11-14",
+      "form": "4",
+      "primary_document": "xslF345X05/rdgdoc.xml",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1659617/000143774925035182/xslF345X05/rdgdoc.xml",
+      "relevance_score": 8,
+      "matched_keywords": [
+        "common_stock",
+        "exercise_price",
+        "warrant"
+      ],
+      "snippet": "ount (A) or (D) Price Table II - Derivative Securities Acquired, Disposed of, or Beneficially Owned (e.g., puts, calls, warrants, options, convertible securities) 1. Title of Derivative Security (Instr. 3) 2. Conversion or Exercise Price of Deriva",
+      "candidate_topics": [
+        "dilution",
+        "warrants"
+      ],
+      "source_ref": "sec_archive_0001659617"
+    },
+    {
+      "accession_number": "0001437749-25-035179",
+      "filing_date": "2025-11-14",
+      "form": "4",
+      "primary_document": "xslF345X05/rdgdoc.xml",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1659617/000143774925035179/xslF345X05/rdgdoc.xml",
+      "relevance_score": 8,
+      "matched_keywords": [
+        "common_stock",
+        "exercise_price",
+        "warrant"
+      ],
+      "snippet": "ount (A) or (D) Price Table II - Derivative Securities Acquired, Disposed of, or Beneficially Owned (e.g., puts, calls, warrants, options, convertible securities) 1. Title of Derivative Security (Instr. 3) 2. Conversion or Exercise Price of Deriva",
+      "candidate_topics": [
+        "dilution",
+        "warrants"
+      ],
+      "source_ref": "sec_archive_0001659617"
+    },
+    {
+      "accession_number": "0001437749-25-035177",
+      "filing_date": "2025-11-14",
+      "form": "4",
+      "primary_document": "xslF345X05/rdgdoc.xml",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1659617/000143774925035177/xslF345X05/rdgdoc.xml",
+      "relevance_score": 8,
+      "matched_keywords": [
+        "common_stock",
+        "exercise_price",
+        "warrant"
+      ],
+      "snippet": "ount (A) or (D) Price Table II - Derivative Securities Acquired, Disposed of, or Beneficially Owned (e.g., puts, calls, warrants, options, convertible securities) 1. Title of Derivative Security (Instr. 3) 2. Conversion or Exercise Price of Deriva",
+      "candidate_topics": [
+        "dilution",
+        "warrants"
+      ],
+      "source_ref": "sec_archive_0001659617"
+    },
+    {
+      "accession_number": "0001437749-25-035174",
+      "filing_date": "2025-11-14",
+      "form": "4",
+      "primary_document": "xslF345X05/rdgdoc.xml",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1659617/000143774925035174/xslF345X05/rdgdoc.xml",
+      "relevance_score": 8,
+      "matched_keywords": [
+        "common_stock",
+        "exercise_price",
+        "warrant"
+      ],
+      "snippet": "ount (A) or (D) Price Table II - Derivative Securities Acquired, Disposed of, or Beneficially Owned (e.g., puts, calls, warrants, options, convertible securities) 1. Title of Derivative Security (Instr. 3) 2. Conversion or Exercise Price of Deriva",
+      "candidate_topics": [
+        "dilution",
+        "warrants"
+      ],
+      "source_ref": "sec_archive_0001659617"
+    },
+    {
+      "accession_number": "0001437749-25-035170",
+      "filing_date": "2025-11-14",
+      "form": "4",
+      "primary_document": "xslF345X05/rdgdoc.xml",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1659617/000143774925035170/xslF345X05/rdgdoc.xml",
+      "relevance_score": 8,
+      "matched_keywords": [
+        "common_stock",
+        "exercise_price",
+        "warrant"
+      ],
+      "snippet": "ount (A) or (D) Price Table II - Derivative Securities Acquired, Disposed of, or Beneficially Owned (e.g., puts, calls, warrants, options, convertible securities) 1. Title of Derivative Security (Instr. 3) 2. Conversion or Exercise Price of Deriva",
+      "candidate_topics": [
+        "dilution",
+        "warrants"
+      ],
+      "source_ref": "sec_archive_0001659617"
+    },
+    {
+      "accession_number": "0001437749-25-035168",
+      "filing_date": "2025-11-14",
+      "form": "4",
+      "primary_document": "xslF345X05/rdgdoc.xml",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1659617/000143774925035168/xslF345X05/rdgdoc.xml",
+      "relevance_score": 8,
+      "matched_keywords": [
+        "common_stock",
+        "exercise_price",
+        "warrant"
+      ],
+      "snippet": "ount (A) or (D) Price Table II - Derivative Securities Acquired, Disposed of, or Beneficially Owned (e.g., puts, calls, warrants, options, convertible securities) 1. Title of Derivative Security (Instr. 3) 2. Conversion or Exercise Price of Deriva",
+      "candidate_topics": [
+        "dilution",
+        "warrants"
+      ],
+      "source_ref": "sec_archive_0001659617"
+    },
+    {
+      "accession_number": "0001437749-26-021612",
+      "filing_date": "2026-06-24",
+      "form": "4",
+      "primary_document": "xslF345X06/rdgdoc.xml",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1659617/000143774926021612/xslF345X06/rdgdoc.xml",
+      "relevance_score": 8,
+      "matched_keywords": [
+        "common_stock",
+        "exercise_price",
+        "warrant"
+      ],
+      "snippet": "21 (2) D $ 3.12 753 D Table II - Derivative Securities Acquired, Disposed of, or Beneficially Owned (e.g., puts, calls, warrants, options, convertible securities) 1. Title of Derivative Security (Instr. 3) 2. Conversion or Exercise Price of Deriva",
+      "candidate_topics": [
+        "dilution",
+        "warrants"
+      ],
+      "source_ref": "sec_archive_0001659617"
+    },
+    {
+      "accession_number": "0001437749-26-021611",
+      "filing_date": "2026-06-24",
+      "form": "4",
+      "primary_document": "xslF345X06/rdgdoc.xml",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1659617/000143774926021611/xslF345X06/rdgdoc.xml",
+      "relevance_score": 8,
+      "matched_keywords": [
+        "common_stock",
+        "exercise_price",
+        "warrant"
+      ],
+      "snippet": "(2) D $ 3.12 31,007 D Table II - Derivative Securities Acquired, Disposed of, or Beneficially Owned (e.g., puts, calls, warrants, options, convertible securities) 1. Title of Derivative Security (Instr. 3) 2. Conversion or Exercise Price of Deriva",
+      "candidate_topics": [
+        "dilution",
+        "warrants"
+      ],
+      "source_ref": "sec_archive_0001659617"
+    },
+    {
+      "accession_number": "0001437749-26-021610",
+      "filing_date": "2026-06-24",
+      "form": "4",
+      "primary_document": "xslF345X06/rdgdoc.xml",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1659617/000143774926021610/xslF345X06/rdgdoc.xml",
+      "relevance_score": 8,
+      "matched_keywords": [
+        "common_stock",
+        "exercise_price",
+        "warrant"
+      ],
+      "snippet": "(2) D $ 3.12 12,340 D Table II - Derivative Securities Acquired, Disposed of, or Beneficially Owned (e.g., puts, calls, warrants, options, convertible securities) 1. Title of Derivative Security (Instr. 3) 2. Conversion or Exercise Price of Deriva",
+      "candidate_topics": [
+        "dilution",
+        "warrants"
+      ],
+      "source_ref": "sec_archive_0001659617"
+    },
+    {
+      "accession_number": "0001437749-25-022386",
+      "filing_date": "2025-07-09",
+      "form": "8-K",
+      "primary_document": "mbrx20250708_8k.htm",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1659617/000143774925022386/mbrx20250708_8k.htm",
+      "relevance_score": 6,
+      "matched_keywords": [
+        "atm",
+        "common_stock"
+      ],
+      "snippet": "ine (also known as “Ara-C” and for which the combination of Annamycin and Ara-C is referred to as “AnnAraC”) for the treatment of adult patients with acute myeloid leukemia (AML) who are refractory to or relapsed (R/R) after induction therapy",
+      "candidate_topics": [
+        "capital_raising",
+        "dilution"
+      ],
+      "source_ref": "sec_archive_0001659617"
+    },
+    {
+      "accession_number": "0001437749-25-027241",
+      "filing_date": "2025-08-18",
+      "form": "8-K",
+      "primary_document": "mbrx20250818c_8k.htm",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1659617/000143774925027241/mbrx20250818c_8k.htm",
+      "relevance_score": 6,
+      "matched_keywords": [
+        "common_stock",
+        "warrant"
+      ],
+      "snippet": "s Against Abstain Broker Non-Votes 838,183 486,273 55,059 4,661,597 Proposal 5. Approve the Nasdaq Proposal for Certain Warrants Issued on February 26, 2025 - The Company's stockholders approved the issuance of up to 6,542,058 shares of Company co",
+      "candidate_topics": [
+        "dilution",
+        "warrants"
+      ],
+      "source_ref": "sec_archive_0001659617"
+    },
+    {
+      "accession_number": "0001437749-25-027798",
+      "filing_date": "2025-08-27",
+      "form": "8-K",
+      "primary_document": "mbrx20250826_8k.htm",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1659617/000143774925027798/mbrx20250826_8k.htm",
+      "relevance_score": 6,
+      "matched_keywords": [
+        "atm",
+        "common_stock"
+      ],
+      "snippet": "abine (also known as “Ara-C” and for which the combination of Annamycin and Ara-C is referred to as AnnAraC) for the treatment of subjects with acute myeloid leukemia (AML). A copy of the press release is attached to this report as Exhibit 99.",
+      "candidate_topics": [
+        "capital_raising",
+        "dilution"
+      ],
+      "source_ref": "sec_archive_0001659617"
+    },
+    {
+      "accession_number": "0001437749-25-028528",
+      "filing_date": "2025-09-08",
+      "form": "8-K",
+      "primary_document": "mbrx20250905_8k.htm",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1659617/000143774925028528/mbrx20250905_8k.htm",
+      "relevance_score": 6,
+      "matched_keywords": [
+        "atm",
+        "common_stock"
+      ],
+      "snippet": "ine (also known as “Ara-C” and for which the combination of Annamycin and Ara-C is referred to as “AnnAraC”) for the treatment of adult patients with acute myeloid leukemia (AML) who are refractory to or relapsed (R/R) after induction therapy",
+      "candidate_topics": [
+        "capital_raising",
+        "dilution"
+      ],
+      "source_ref": "sec_archive_0001659617"
+    },
+    {
+      "accession_number": "0001437749-25-028604",
+      "filing_date": "2025-09-09",
+      "form": "8-K",
+      "primary_document": "mbrx20250908c_8k.htm",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1659617/000143774925028604/mbrx20250908c_8k.htm",
+      "relevance_score": 6,
+      "matched_keywords": [
+        "atm",
+        "common_stock"
+      ],
+      "snippet": "ine (also known as “Ara-C” and for which the combination of Annamycin and Ara-C is referred to as “AnnAraC”) for the treatment of adult patients with acute myeloid leukemia (AML) who are refractory to or relapsed (R/R) after induction therapy",
+      "candidate_topics": [
+        "capital_raising",
+        "dilution"
+      ],
+      "source_ref": "sec_archive_0001659617"
+    },
+    {
+      "accession_number": "0001437749-25-031123",
+      "filing_date": "2025-10-16",
+      "form": "8-K",
+      "primary_document": "mbrx20251013_8k.htm",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1659617/000143774925031123/mbrx20251013_8k.htm",
+      "relevance_score": 6,
+      "matched_keywords": [
+        "common_stock",
+        "warrant"
+      ],
+      "snippet": "Exchange Commission on September 15, 2025 (the “Proxy Statement”). Proposal 1. Approve the Nasdaq Proposal for Certain Warrants Issued on August 28, 2025 - The Company's stockholders approved the issuance of up to 64,864,864 shares of Company com",
+      "candidate_topics": [
+        "dilution",
+        "warrants"
+      ],
+      "source_ref": "sec_archive_0001659617"
+    },
+    {
+      "accession_number": "0001437749-25-031574",
+      "filing_date": "2025-10-23",
+      "form": "8-K",
+      "primary_document": "mbrx20251020_8k.htm",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1659617/000143774925031574/mbrx20251020_8k.htm",
+      "relevance_score": 6,
+      "matched_keywords": [
+        "atm",
+        "common_stock"
+      ],
+      "snippet": "m, Inc. to commence an investigator-initiated Phase 1B/2 single-arm study evaluating Annamycin for third-line (“3L”) treatment of advanced pancreatic cancer. A copy of the press release is attached to this report as Exhibit 99.1 and is incorpo",
+      "candidate_topics": [
+        "capital_raising",
+        "dilution"
+      ],
+      "source_ref": "sec_archive_0001659617"
+    },
+    {
+      "accession_number": "0001437749-25-034263",
+      "filing_date": "2025-11-12",
+      "form": "8-K",
+      "primary_document": "mbrx20251110_8k.htm",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1659617/000143774925034263/mbrx20251110_8k.htm",
+      "relevance_score": 6,
+      "matched_keywords": [
+        "atm",
+        "common_stock"
+      ],
+      "snippet": "of North Carolina at Chapel Hill (UNC) for investigator-initiated preclinical research evaluating Annamycin for the treatment of pancreatic cancer. A copy of the press release is attached to this report as Exhibit 99.1 and is incorporated by",
+      "candidate_topics": [
+        "capital_raising",
+        "dilution"
+      ],
+      "source_ref": "sec_archive_0001659617"
+    },
+    {
+      "accession_number": "0001437749-25-034635",
+      "filing_date": "2025-11-13",
+      "form": "8-K",
+      "primary_document": "mbrx20251112_8k.htm",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1659617/000143774925034635/mbrx20251112_8k.htm",
+      "relevance_score": 6,
+      "matched_keywords": [
+        "atm",
+        "common_stock"
+      ],
+      "snippet": "data having consented to its pivotal Phase 2B/3 “MIRACLE” study of Annamycin in combination with cytarabine for the treatment of adult patients with acute myeloid leukemia (AML) who are refractory to or relapsed after induction therapy. The t",
+      "candidate_topics": [
+        "capital_raising",
+        "dilution"
+      ],
+      "source_ref": "sec_archive_0001659617"
+    },
+    {
+      "accession_number": "0001437749-25-037084",
+      "filing_date": "2025-12-08",
+      "form": "8-K",
+      "primary_document": "mbrx20251205_8k.htm",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1659617/000143774925037084/mbrx20251205_8k.htm",
+      "relevance_score": 6,
+      "matched_keywords": [
+        "atm",
+        "common_stock"
+      ],
+      "snippet": "st levels in the Basque Country, Spain, for investigator-initiated preclinical research evaluating Annamycin for the treatment of glioblastoma multiforme (GBM), a form of brain cancer. A copy of the press release is attached to this report as",
+      "candidate_topics": [
+        "capital_raising",
+        "dilution"
+      ],
+      "source_ref": "sec_archive_0001659617"
+    },
+    {
+      "accession_number": "0001437749-25-037209",
+      "filing_date": "2025-12-09",
+      "form": "8-K",
+      "primary_document": "mbrx20251208_8k.htm",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1659617/000143774925037209/mbrx20251208_8k.htm",
+      "relevance_score": 6,
+      "matched_keywords": [
+        "atm",
+        "common_stock"
+      ],
+      "snippet": "data having consented to its pivotal Phase 2B/3 “MIRACLE” study of Annamycin in combination with cytarabine for the treatment of adult patients with acute myeloid leukemia (AML) who are refractory to or relapsed (R/R) after induction therapy",
+      "candidate_topics": [
+        "capital_raising",
+        "dilution"
+      ],
+      "source_ref": "sec_archive_0001659617"
+    },
+    {
+      "accession_number": "0001437749-26-003119",
+      "filing_date": "2026-02-05",
+      "form": "8-K",
+      "primary_document": "mbrx20260204_8k.htm",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1659617/000143774926003119/mbrx20260204_8k.htm",
+      "relevance_score": 6,
+      "matched_keywords": [
+        "common_stock",
+        "warrant"
+      ],
+      "snippet": "and Exchange Commission on January 2, 2026 (the “Proxy Statement”). Proposal 1. Approve the Nasdaq Proposal for Certain Warrants Issued on December 11, 2025 - The Company's stockholders approved the issuance of up to 2,610,823 shares of Company co",
+      "candidate_topics": [
+        "dilution",
+        "warrants"
+      ],
+      "source_ref": "sec_archive_0001659617"
+    },
+    {
+      "accession_number": "0001437749-26-004455",
+      "filing_date": "2026-02-18",
+      "form": "8-K",
+      "primary_document": "mbrx20260216c_8k.htm",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1659617/000143774926004455/mbrx20260216c_8k.htm",
+      "relevance_score": 6,
+      "matched_keywords": [
+        "atm",
+        "common_stock"
+      ],
+      "snippet": "e been treated to date in its pivotal Phase 2B/3 “MIRACLE” study of Annamycin in combination with cytarabine for the treatment of adult patients with acute myeloid leukemia (AML) who are refractory to or relapsed (R/R) after induction therapy",
+      "candidate_topics": [
+        "capital_raising",
+        "dilution"
+      ],
+      "source_ref": "sec_archive_0001659617"
+    },
+    {
+      "accession_number": "0001437749-26-009298",
+      "filing_date": "2026-03-23",
+      "form": "8-K",
+      "primary_document": "mbrx20260320_8k.htm",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1659617/000143774926009298/mbrx20260320_8k.htm",
+      "relevance_score": 6,
+      "matched_keywords": [
+        "atm",
+        "common_stock"
+      ],
+      "snippet": "rolled in its pivotal Phase 2B/3 MIRACLE trial evaluating Annamycin in combination with cytarabine (AnnAraC) for the treatment of adult subjects with relapsed or refractory acute myeloid leukemia (R/R AML). This milestone triggers the final ph",
+      "candidate_topics": [
+        "capital_raising",
+        "dilution"
+      ],
+      "source_ref": "sec_archive_0001659617"
+    },
+    {
+      "accession_number": "0001437749-26-012325",
+      "filing_date": "2026-04-15",
+      "form": "8-K",
+      "primary_document": "mbrx20260408_8k.htm",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1659617/000143774926012325/mbrx20260408_8k.htm",
+      "relevance_score": 6,
+      "matched_keywords": [
+        "common_stock",
+        "warrant"
+      ],
+      "snippet": "s and Exchange Commission on March 9, 2026 (the “Proxy Statement”). Proposal 1. Approve the Nasdaq Proposal for Certain Warrants Issued on February 20, 2026 - The Company's stockholders approved the issuance of up to 6,367,956 shares of Company co",
+      "candidate_topics": [
+        "dilution",
+        "warrants"
+      ],
+      "source_ref": "sec_archive_0001659617"
+    },
+    {
+      "accession_number": "0001437749-26-013083",
+      "filing_date": "2026-04-23",
+      "form": "8-K",
+      "primary_document": "mbrx20260422_8k.htm",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1659617/000143774926013083/mbrx20260422_8k.htm",
+      "relevance_score": 6,
+      "matched_keywords": [
+        "atm",
+        "common_stock"
+      ],
+      "snippet": "tistical significance. These findings were accompanied by a meaningful survival benefit in a metastatic model, where treatment extended median survival by more than 60% compared to control, underscoring the potential clinical relevance of L-AN",
+      "candidate_topics": [
+        "capital_raising",
+        "dilution"
+      ],
+      "source_ref": "sec_archive_0001659617"
+    },
+    {
+      "accession_number": "0001437749-26-016260",
+      "filing_date": "2026-05-12",
+      "form": "8-K",
+      "primary_document": "mbrx20260511d_8k.htm",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1659617/000143774926016260/mbrx20260511d_8k.htm",
+      "relevance_score": 6,
+      "matched_keywords": [
+        "atm",
+        "common_stock"
+      ],
+      "snippet": "fic journals \"L-Annamycin\"), the Company’s next-generation anthracycline currently in late-stage development for the treatment of relapsed/refractory acute myeloid leukemia (R/R AML). A copy of the press release is attached to this report as E",
+      "candidate_topics": [
+        "capital_raising",
+        "dilution"
+      ],
+      "source_ref": "sec_archive_0001659617"
+    },
+    {
+      "accession_number": "0001437749-26-016535",
+      "filing_date": "2026-05-13",
+      "form": "8-K",
+      "primary_document": "mbrx20260511_8k.htm",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1659617/000143774926016535/mbrx20260511_8k.htm",
+      "relevance_score": 6,
+      "matched_keywords": [
+        "atm",
+        "common_stock"
+      ],
+      "snippet": "ding of data from its pivotal Phase 2B/3 “MIRACLE” trial evaluating Annamycin in combination with cytarabine for the treatment of subjects that have been relapsed or refractory to their primary line of treatment for acute myeloid leukemia (R/R",
+      "candidate_topics": [
+        "capital_raising",
+        "dilution"
+      ],
+      "source_ref": "sec_archive_0001659617"
+    },
+    {
+      "accession_number": "0001437749-26-022088",
+      "filing_date": "2026-06-30",
+      "form": "8-K",
+      "primary_document": "mbrx20260630_8k.htm",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1659617/000143774926022088/mbrx20260630_8k.htm",
+      "relevance_score": 6,
+      "matched_keywords": [
+        "atm",
+        "common_stock"
+      ],
+      "snippet": "pivotal Phase 2/3 MIRACLE trial, analyzed on a full intent-to-treat basis with no patient exclusions. Both Annamycin treatment arms demonstrated favorable efficacy trends compared with the control arm in patients with relapsed or refractory ac",
+      "candidate_topics": [
+        "capital_raising",
+        "dilution"
+      ],
+      "source_ref": "sec_archive_0001659617"
+    },
+    {
+      "accession_number": "0001437749-26-022087",
+      "filing_date": "2026-06-30",
+      "form": "8-K",
+      "primary_document": "mbrx20260629_8k.htm",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1659617/000143774926022087/mbrx20260629_8k.htm",
+      "relevance_score": 6,
+      "matched_keywords": [
+        "common_stock",
+        "warrant"
+      ],
+      "snippet": "1 Other Events Subsequent to the filing on May 14, 2026 of the Company's Form 10-Q for the period ended March 31, 2026, warrants to purchase 1,361,500 shares of Company common stock have been exercised for gross proceeds of approximately $2.7 mill",
+      "candidate_topics": [
+        "dilution",
+        "warrants"
+      ],
+      "source_ref": "sec_archive_0001659617"
+    },
+    {
+      "accession_number": "0001437749-25-028767",
+      "filing_date": "2025-09-10",
+      "form": "S-8",
+      "primary_document": "mbrx20250908_s8.htm",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1659617/000143774925028767/mbrx20250908_s8.htm",
+      "relevance_score": 5,
+      "matched_keywords": [
+        "common_stock",
+        "offering"
+      ],
+      "snippet": "offered would not exceed that which was registered) and any deviation from the low or high end of the estimated maximum offering range may be reflected in the form of prospectus filed with the Commission pursuant to Rule 424(b) if, in the aggregate",
+      "candidate_topics": [
+        "capital_raising",
+        "dilution"
+      ],
+      "source_ref": "sec_archive_0001659617"
+    },
+    {
+      "accession_number": "0001437749-25-020729",
+      "filing_date": "2025-06-18",
+      "form": "8-K",
+      "primary_document": "mbrx20250617_8k.htm",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1659617/000143774925020729/mbrx20250617_8k.htm",
+      "relevance_score": 4,
+      "matched_keywords": [
+        "common_stock"
+      ],
+      "snippet": "pursuant to Section 12(b) of the Act: Title of each class Trading Symbol (s) Name of each exchange on which registered Common Stock , par value $.001 per share MBRX The NASDAQ Stock Market LLC Item 7.01 Regulation FD Disclosure On June 18, 2025, Molec",
+      "candidate_topics": [
+        "dilution"
+      ],
+      "source_ref": "sec_archive_0001659617"
+    },
+    {
+      "accession_number": "0001437749-25-021445",
+      "filing_date": "2025-06-27",
+      "form": "8-K",
+      "primary_document": "mbrx20250627_8k.htm",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1659617/000143774925021445/mbrx20250627_8k.htm",
+      "relevance_score": 4,
+      "matched_keywords": [
+        "common_stock"
+      ],
+      "snippet": "pursuant to Section 12(b) of the Act: Title of each class Trading Symbol (s) Name of each exchange on which registered Common Stock , par value $.001 per share MBRX The NASDAQ Stock Market LLC Item 3.01. Notice of Delisting or Failure to Satisfy a Con",
+      "candidate_topics": [
+        "dilution"
+      ],
+      "source_ref": "sec_archive_0001659617"
+    },
+    {
+      "accession_number": "0001437749-25-022878",
+      "filing_date": "2025-07-17",
+      "form": "8-K",
+      "primary_document": "mbrx20250716_8k.htm",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1659617/000143774925022878/mbrx20250716_8k.htm",
+      "relevance_score": 4,
+      "matched_keywords": [
+        "common_stock"
+      ],
+      "snippet": "pursuant to Section 12(b) of the Act: Title of each class Trading Symbol (s) Name of each exchange on which registered Common Stock , par value $.001 per share MBRX The NASDAQ Stock Market LLC Item 7.01 Regulation FD Disclosure On July 17, 2025, Molec",
+      "candidate_topics": [
+        "dilution"
+      ],
+      "source_ref": "sec_archive_0001659617"
+    },
+    {
+      "accession_number": "0001437749-25-023863",
+      "filing_date": "2025-07-30",
+      "form": "8-K",
+      "primary_document": "mbrx20250729c_8k.htm",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1659617/000143774925023863/mbrx20250729c_8k.htm",
+      "relevance_score": 4,
+      "matched_keywords": [
+        "common_stock"
+      ],
+      "snippet": "pursuant to Section 12(b) of the Act: Title of each class Trading Symbol (s) Name of each exchange on which registered Common Stock , par value $.001 per share MBRX The NASDAQ Stock Market LLC Item 7.01 Regulation FD Disclosure On July 30, 2025, Molec",
+      "candidate_topics": [
+        "dilution"
+      ],
+      "source_ref": "sec_archive_0001659617"
+    },
+    {
+      "accession_number": "0001437749-25-024411",
+      "filing_date": "2025-08-01",
+      "form": "8-K",
+      "primary_document": "mbrx20250731_8k.htm",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1659617/000143774925024411/mbrx20250731_8k.htm",
+      "relevance_score": 4,
+      "matched_keywords": [
+        "common_stock"
+      ],
+      "snippet": "pursuant to Section 12(b) of the Act: Title of each class Trading Symbol (s) Name of each exchange on which registered Common Stock , par value $.001 per share MBRX The NASDAQ Stock Market LLC Item 7.01 Regulation FD Disclosure On August 1, 2025, Mole",
+      "candidate_topics": [
+        "dilution"
+      ],
+      "source_ref": "sec_archive_0001659617"
+    },
+    {
+      "accession_number": "0001437749-25-024960",
+      "filing_date": "2025-08-06",
+      "form": "8-K",
+      "primary_document": "mbrx20250805_8k.htm",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1659617/000143774925024960/mbrx20250805_8k.htm",
+      "relevance_score": 4,
+      "matched_keywords": [
+        "common_stock"
+      ],
+      "snippet": "pursuant to Section 12(b) of the Act: Title of each class Trading Symbol (s) Name of each exchange on which registered Common Stock , par value $.001 per share MBRX The NASDAQ Stock Market LLC Item 7.01 Regulation FD Disclosure On August 6, 2025, Mole",
+      "candidate_topics": [
+        "dilution"
+      ],
+      "source_ref": "sec_archive_0001659617"
+    },
+    {
+      "accession_number": "0001437749-25-026357",
+      "filing_date": "2025-08-13",
+      "form": "8-K",
+      "primary_document": "mbrx20250811_8k.htm",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1659617/000143774925026357/mbrx20250811_8k.htm",
+      "relevance_score": 4,
+      "matched_keywords": [
+        "common_stock"
+      ],
+      "snippet": "pursuant to Section 12(b) of the Act: Title of each class Trading Symbol (s) Name of each exchange on which registered Common Stock , par value $.001 per share MBRX The NASDAQ Stock Market LLC Item 2.02 Results of Operations and Financial Condition. O",
+      "candidate_topics": [
+        "dilution"
+      ],
+      "source_ref": "sec_archive_0001659617"
+    },
+    {
+      "accession_number": "0001437749-25-027247",
+      "filing_date": "2025-08-18",
+      "form": "8-K",
+      "primary_document": "mbrx20250818_8k.htm",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1659617/000143774925027247/mbrx20250818_8k.htm",
+      "relevance_score": 4,
+      "matched_keywords": [
+        "common_stock"
+      ],
+      "snippet": "pursuant to Section 12(b) of the Act: Title of each class Trading Symbol (s) Name of each exchange on which registered Common Stock , par value $.001 per share MBRX The NASDAQ Stock Market LLC Item 7.01 Regulation FD Disclosure On August 18, 2025, Mol",
+      "candidate_topics": [
+        "dilution"
+      ],
+      "source_ref": "sec_archive_0001659617"
+    },
+    {
+      "accession_number": "0001437749-25-028572",
+      "filing_date": "2025-09-08",
+      "form": "8-K",
+      "primary_document": "mbrx20250908_8k.htm",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1659617/000143774925028572/mbrx20250908_8k.htm",
+      "relevance_score": 4,
+      "matched_keywords": [
+        "common_stock"
+      ],
+      "snippet": "pursuant to Section 12(b) of the Act: Title of each class Trading Symbol (s) Name of each exchange on which registered Common Stock , par value $.001 per share MBRX The NASDAQ Stock Market LLC Item 7.01 Regulation FD Disclosure On September 8, 2025, M",
+      "candidate_topics": [
+        "dilution"
+      ],
+      "source_ref": "sec_archive_0001659617"
+    },
+    {
+      "accession_number": "0001437749-25-029847",
+      "filing_date": "2025-09-25",
+      "form": "8-K",
+      "primary_document": "mbrx20250923_8k.htm",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1659617/000143774925029847/mbrx20250923_8k.htm",
+      "relevance_score": 4,
+      "matched_keywords": [
+        "common_stock"
+      ],
+      "snippet": "pursuant to Section 12(b) of the Act: Title of each class Trading Symbol (s) Name of each exchange on which registered Common Stock , par value $.001 per share MBRX The NASDAQ Stock Market LLC Item 7.01 Regulation FD Disclosure On September 25, 2025,",
+      "candidate_topics": [
+        "dilution"
+      ],
+      "source_ref": "sec_archive_0001659617"
+    },
+    {
+      "accession_number": "0001437749-25-032076",
+      "filing_date": "2025-10-29",
+      "form": "8-K",
+      "primary_document": "mbrx20251028_8k.htm",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1659617/000143774925032076/mbrx20251028_8k.htm",
+      "relevance_score": 4,
+      "matched_keywords": [
+        "common_stock"
+      ],
+      "snippet": "pursuant to Section 12(b) of the Act: Title of each class Trading Symbol (s) Name of each exchange on which registered Common Stock , par value $.001 per share MBRX The NASDAQ Stock Market LLC Item 7.01 Regulation FD Disclosure On October 29, 2025, Mo",
+      "candidate_topics": [
+        "dilution"
+      ],
+      "source_ref": "sec_archive_0001659617"
+    },
+    {
+      "accession_number": "0001437749-25-032447",
+      "filing_date": "2025-10-30",
+      "form": "8-K",
+      "primary_document": "mbrx20251030_8k.htm",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1659617/000143774925032447/mbrx20251030_8k.htm",
+      "relevance_score": 4,
+      "matched_keywords": [
+        "common_stock"
+      ],
+      "snippet": "pursuant to Section 12(b) of the Act: Title of each class Trading Symbol (s) Name of each exchange on which registered Common Stock , par value $.001 per share MBRX The NASDAQ Stock Market LLC Item 7.01 Regulation FD Disclosure On October 30, 2025, Mo",
+      "candidate_topics": [
+        "dilution"
+      ],
+      "source_ref": "sec_archive_0001659617"
+    },
+    {
+      "accession_number": "0001437749-25-036006",
+      "filing_date": "2025-11-21",
+      "form": "8-K",
+      "primary_document": "mbrx20251121_8k.htm",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1659617/000143774925036006/mbrx20251121_8k.htm",
+      "relevance_score": 4,
+      "matched_keywords": [
+        "common_stock"
+      ],
+      "snippet": "pursuant to Section 12(b) of the Act: Title of each class Trading Symbol (s) Name of each exchange on which registered Common Stock , par value $.001 per share MBRX The NASDAQ Stock Market LLC Item 3.01 Notice of Delisting or Failure to Satisfy a Cont",
+      "candidate_topics": [
+        "dilution"
+      ],
+      "source_ref": "sec_archive_0001659617"
+    },
+    {
+      "accession_number": "0001437749-25-036082",
+      "filing_date": "2025-11-24",
+      "form": "8-K",
+      "primary_document": "mbrx20251121c_8k.htm",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1659617/000143774925036082/mbrx20251121c_8k.htm",
+      "relevance_score": 4,
+      "matched_keywords": [
+        "common_stock"
+      ],
+      "snippet": "pursuant to Section 12(b) of the Act: Title of each class Trading Symbol (s) Name of each exchange on which registered Common Stock, par value $.001 per share MBRX The NASDAQ Stock Market LLC Item 7.01 Regulation FD Disclosure On November 24, 2025, Mo",
+      "candidate_topics": [
+        "dilution"
+      ],
+      "source_ref": "sec_archive_0001659617"
+    },
+    {
+      "accession_number": "0001437749-25-038047",
+      "filing_date": "2025-12-16",
+      "form": "8-K",
+      "primary_document": "mbrx20251215_8k.htm",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1659617/000143774925038047/mbrx20251215_8k.htm",
+      "relevance_score": 4,
+      "matched_keywords": [
+        "common_stock"
+      ],
+      "snippet": "pursuant to Section 12(b) of the Act: Title of each class Trading Symbol (s) Name of each exchange on which registered Common Stock , par value $.001 per share MBRX The NASDAQ Stock Market LLC Item 8.01 Other Events. As previously reported, on June 27",
+      "candidate_topics": [
+        "dilution"
+      ],
+      "source_ref": "sec_archive_0001659617"
+    },
+    {
+      "accession_number": "0001437749-25-038079",
+      "filing_date": "2025-12-17",
+      "form": "8-K",
+      "primary_document": "mbrx20251216_8k.htm",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1659617/000143774925038079/mbrx20251216_8k.htm",
+      "relevance_score": 4,
+      "matched_keywords": [
+        "common_stock"
+      ],
+      "snippet": "pursuant to Section 12(b) of the Act: Title of each class Trading Symbol (s) Name of each exchange on which registered Common Stock , par value $.001 per share MBRX The NASDAQ Stock Market LLC Item 7.01 Regulation FD Disclosure On December 17, 2025, M",
+      "candidate_topics": [
+        "dilution"
+      ],
+      "source_ref": "sec_archive_0001659617"
+    },
+    {
+      "accession_number": "0001437749-26-000695",
+      "filing_date": "2026-01-07",
+      "form": "8-K",
+      "primary_document": "mbrx20260106_8k.htm",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1659617/000143774926000695/mbrx20260106_8k.htm",
+      "relevance_score": 4,
+      "matched_keywords": [
+        "common_stock"
+      ],
+      "snippet": "pursuant to Section 12(b) of the Act: Title of each class Trading Symbol (s) Name of each exchange on which registered Common Stock , par value $.001 per share MBRX The NASDAQ Stock Market LLC Item 8.01 Other Events. As previously disclosed, on May 23",
+      "candidate_topics": [
+        "dilution"
+      ],
+      "source_ref": "sec_archive_0001659617"
+    },
+    {
+      "accession_number": "0001437749-26-001050",
+      "filing_date": "2026-01-12",
+      "form": "8-K",
+      "primary_document": "mbrx20260110_8k.htm",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1659617/000143774926001050/mbrx20260110_8k.htm",
+      "relevance_score": 4,
+      "matched_keywords": [
+        "common_stock"
+      ],
+      "snippet": "pursuant to Section 12(b) of the Act: Title of each class Trading Symbol (s) Name of each exchange on which registered Common Stock , par value $.001 per share MBRX The NASDAQ Stock Market LLC Item 7.01 Regulation FD Disclosure On January 12, 2026, Mo",
+      "candidate_topics": [
+        "dilution"
+      ],
+      "source_ref": "sec_archive_0001659617"
+    },
+    {
+      "accession_number": "0001437749-26-001140",
+      "filing_date": "2026-01-13",
+      "form": "8-K",
+      "primary_document": "mbrx20260110c_8k.htm",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1659617/000143774926001140/mbrx20260110c_8k.htm",
+      "relevance_score": 4,
+      "matched_keywords": [
+        "common_stock"
+      ],
+      "snippet": "pursuant to Section 12(b) of the Act: Title of each class Trading Symbol (s) Name of each exchange on which registered Common Stock , par value $.001 per share MBRX The NASDAQ Stock Market LLC Item 7.01 Regulation FD Disclosure On January 13, 2026, Mo",
+      "candidate_topics": [
+        "dilution"
+      ],
+      "source_ref": "sec_archive_0001659617"
+    },
+    {
+      "accession_number": "0001437749-26-001484",
+      "filing_date": "2026-01-20",
+      "form": "8-K",
+      "primary_document": "mbrx20260113_8k.htm",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1659617/000143774926001484/mbrx20260113_8k.htm",
+      "relevance_score": 4,
+      "matched_keywords": [
+        "common_stock"
+      ],
+      "snippet": "pursuant to Section 12(b) of the Act: Title of each class Trading Symbol (s) Name of each exchange on which registered Common Stock , par value $.001 per share MBRX The NASDAQ Stock Market LLC Item 7.01 Regulation FD Disclosure On January 20, 2026, Mo",
+      "candidate_topics": [
+        "dilution"
+      ],
+      "source_ref": "sec_archive_0001659617"
+    },
+    {
+      "accession_number": "0001437749-26-004236",
+      "filing_date": "2026-02-17",
+      "form": "8-K",
+      "primary_document": "mbrx20260216_8k.htm",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1659617/000143774926004236/mbrx20260216_8k.htm",
+      "relevance_score": 4,
+      "matched_keywords": [
+        "common_stock"
+      ],
+      "snippet": "pursuant to Section 12(b) of the Act: Title of each class Trading Symbol (s) Name of each exchange on which registered Common Stock , par value $.001 per share MBRX The NASDAQ Stock Market LLC Item 7.01 Regulation FD Disclosure On February 17, 2026, M",
+      "candidate_topics": [
+        "dilution"
+      ],
+      "source_ref": "sec_archive_0001659617"
+    },
+    {
+      "accession_number": "0001437749-26-004558",
+      "filing_date": "2026-02-18",
+      "form": "8-K",
+      "primary_document": "mbrx20260217_8k.htm",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1659617/000143774926004558/mbrx20260217_8k.htm",
+      "relevance_score": 4,
+      "matched_keywords": [
+        "common_stock"
+      ],
+      "snippet": "pursuant to Section 12(b) of the Act: Title of each class Trading Symbol (s) Name of each exchange on which registered Common Stock , par value $.001 per share MBRX The NASDAQ Stock Market LLC Item 7.01 Regulation FD Disclosure On February 18, 2026, M",
+      "candidate_topics": [
+        "dilution"
+      ],
+      "source_ref": "sec_archive_0001659617"
+    },
+    {
+      "accession_number": "0001437749-26-008951",
+      "filing_date": "2026-03-19",
+      "form": "8-K",
+      "primary_document": "mbrx20260318_8k.htm",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1659617/000143774926008951/mbrx20260318_8k.htm",
+      "relevance_score": 4,
+      "matched_keywords": [
+        "common_stock"
+      ],
+      "snippet": "pursuant to Section 12(b) of the Act: Title of each class Trading Symbol (s) Name of each exchange on which registered Common Stock , par value $.001 per share MBRX The NASDAQ Stock Market LLC Item 7.01 Regulation FD Disclosure On March 19, 2026, Mole",
+      "candidate_topics": [
+        "dilution"
+      ],
+      "source_ref": "sec_archive_0001659617"
+    },
+    {
+      "accession_number": "0001437749-26-008949",
+      "filing_date": "2026-03-19",
+      "form": "8-K",
+      "primary_document": "mbrx20260317_8k.htm",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1659617/000143774926008949/mbrx20260317_8k.htm",
+      "relevance_score": 4,
+      "matched_keywords": [
+        "common_stock"
+      ],
+      "snippet": "pursuant to Section 12(b) of the Act: Title of each class Trading Symbol (s) Name of each exchange on which registered Common Stock , par value $.001 per share MBRX The NASDAQ Stock Market LLC Item 2.02 Results of Operations and Financial Condition. O",
+      "candidate_topics": [
+        "dilution"
+      ],
+      "source_ref": "sec_archive_0001659617"
+    },
+    {
+      "accession_number": "0001437749-26-015762",
+      "filing_date": "2026-05-08",
+      "form": "8-K",
+      "primary_document": "mbrx20260507_8k.htm",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1659617/000143774926015762/mbrx20260507_8k.htm",
+      "relevance_score": 4,
+      "matched_keywords": [
+        "common_stock"
+      ],
+      "snippet": "pursuant to Section 12(b) of the Act: Title of each class Trading Symbol (s) Name of each exchange on which registered Common Stock , par value $.001 per share MBRX The NASDAQ Stock Market LLC Item 7.01 Regulation FD Disclosure On May 8, 2026, Molecul",
+      "candidate_topics": [
+        "dilution"
+      ],
+      "source_ref": "sec_archive_0001659617"
+    },
+    {
+      "accession_number": "0001437749-26-017226",
+      "filing_date": "2026-05-15",
+      "form": "8-K",
+      "primary_document": "mbrx20260514_8k.htm",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1659617/000143774926017226/mbrx20260514_8k.htm",
+      "relevance_score": 4,
+      "matched_keywords": [
+        "common_stock"
+      ],
+      "snippet": "pursuant to Section 12(b) of the Act: Title of each class Trading Symbol (s) Name of each exchange on which registered Common Stock , par value $.001 per share MBRX The NASDAQ Stock Market LLC Item 2.02 Results of Operations and Financial Condition. O",
+      "candidate_topics": [
+        "dilution"
+      ],
+      "source_ref": "sec_archive_0001659617"
+    },
+    {
+      "accession_number": "0001437749-26-018242",
+      "filing_date": "2026-05-22",
+      "form": "8-K",
+      "primary_document": "mbrx20260522_8k.htm",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1659617/000143774926018242/mbrx20260522_8k.htm",
+      "relevance_score": 4,
+      "matched_keywords": [
+        "common_stock"
+      ],
+      "snippet": "pursuant to Section 12(b) of the Act: Title of each class Trading Symbol (s) Name of each exchange on which registered Common Stock , par value $.001 per share MBRX The NASDAQ Stock Market LLC Item 7.01 Regulation FD Disclosure On May 21, 2026, Molecu",
+      "candidate_topics": [
+        "dilution"
+      ],
+      "source_ref": "sec_archive_0001659617"
+    },
+    {
+      "accession_number": "0001437749-26-018317",
+      "filing_date": "2026-05-26",
+      "form": "8-K",
+      "primary_document": "mbrx20260522c_8k.htm",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1659617/000143774926018317/mbrx20260522c_8k.htm",
+      "relevance_score": 4,
+      "matched_keywords": [
+        "common_stock"
+      ],
+      "snippet": "pursuant to Section 12(b) of the Act: Title of each class Trading Symbol (s) Name of each exchange on which registered Common Stock , par value $.001 per share MBRX The NASDAQ Stock Market LLC Item 7.01 Regulation FD Disclosure On May 26, 2026, Molecu",
+      "candidate_topics": [
+        "dilution"
+      ],
+      "source_ref": "sec_archive_0001659617"
+    },
+    {
+      "accession_number": "0001437749-26-018819",
+      "filing_date": "2026-05-29",
+      "form": "8-K",
+      "primary_document": "mbrx20260529_8k.htm",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1659617/000143774926018819/mbrx20260529_8k.htm",
+      "relevance_score": 4,
+      "matched_keywords": [
+        "common_stock"
+      ],
+      "snippet": "pursuant to Section 12(b) of the Act: Title of each class Trading Symbol (s) Name of each exchange on which registered Common Stock , par value $.001 per share MBRX The NASDAQ Stock Market LLC Item 7.01 Regulation FD Disclosure On May 29, 2026, Molecu",
+      "candidate_topics": [
+        "dilution"
+      ],
+      "source_ref": "sec_archive_0001659617"
+    },
+    {
+      "accession_number": "0001437749-26-019660",
+      "filing_date": "2026-06-05",
+      "form": "8-K",
+      "primary_document": "mbrx20260604_8k.htm",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1659617/000143774926019660/mbrx20260604_8k.htm",
+      "relevance_score": 4,
+      "matched_keywords": [
+        "common_stock"
+      ],
+      "snippet": "pursuant to Section 12(b) of the Act: Title of each class Trading Symbol (s) Name of each exchange on which registered Common Stock , par value $.001 per share MBRX The NASDAQ Stock Market LLC Item 7.01 Regulation FD Disclosure On June 5, 2026, Molecu",
+      "candidate_topics": [
+        "dilution"
+      ],
+      "source_ref": "sec_archive_0001659617"
+    },
+    {
+      "accession_number": "0001437749-25-020612",
+      "filing_date": "2025-06-17",
+      "form": "CORRESP",
+      "primary_document": "filename1.htm",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1659617/000143774925020612/filename1.htm",
+      "relevance_score": 3,
+      "matched_keywords": [
+        "offering"
+      ],
+      "snippet": "Acceleration Request Ladies and Gentlemen: Roth Capital Partners, LLC (“ Roth ”), as placement agent for the referenced offering, hereby concurs in the request by Moleculin Biotech, Inc. that the effective date of the above-referenced registration",
+      "candidate_topics": [
+        "capital_raising"
+      ],
+      "source_ref": "sec_archive_0001659617"
+    },
+    {
+      "accession_number": "0001172661-25-003588",
+      "filing_date": "2025-08-14",
+      "form": "SCHEDULE 13G/A",
+      "primary_document": "xslSCHEDULE_13G_X01/primary_doc.xml",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1659617/000117266125003588/xslSCHEDULE_13G_X01/primary_doc.xml",
+      "relevance_score": 3,
+      "matched_keywords": [
+        "common_stock"
+      ],
+      "snippet": "0549 SCHEDULE 13G UNDER THE SECURITIES EXCHANGE ACT OF 1934 (Amendment No. 4 ) Moleculin Biotech, Inc. (Name of Issuer) Common Stock, par value $.001 per share (Title of Class of Securities) 60855D309 (CUSIP Number) 06/30/2025 (Date of Event Which Requ",
+      "candidate_topics": [
+        "dilution"
+      ],
+      "source_ref": "sec_archive_0001659617"
+    }
+  ],
+  "data_quality_flags": [
+    {
+      "code": "TEXT_SIGNAL_HEURISTIC",
+      "severity": "warning",
+      "message": "La priorización actual usa heurísticas textuales; todavía no sustituye parsing legal/financiero estructurado.",
+      "blocking": false
+    }
+  ],
+  "lineage_ref": "lineage://mbrx/mbrx-2026-07-27-v1/filing-signals"
+}
